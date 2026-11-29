@@ -20,7 +20,7 @@ export class BootScene extends Phaser.Scene {
     drawFullBleedBackground(this, '__NONE__', 0x161113, 0);
 
     this.add
-      .text(400, 232, 'BATTLE CRY: AGE OF MYTHS', {
+      .text(400, 232, 'COMMAND HORIZON', {
         fontFamily: UI_FONT,
         fontSize: '28px',
         fontStyle: 'bold',

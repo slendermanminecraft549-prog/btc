@@ -4,13 +4,13 @@ import { UI_EN_SCREENS } from './uiScreens.en';
 import { UI_EN_TUTORIALS_REWARDS } from './uiTutorialsRewards.en';
 
 const UI_EN_CORE: Record<string, string> = {
-  'app.title': 'Battle Cry: Age of Myths',
-  'boot.loading': 'Loading HiDPI SWF assets...',
-  'boot.loadingPct': 'Loading SWF Act 1–3 assets... {pct}%',
+  'app.title': 'Command Horizon',
+  'boot.loading': 'Loading assets...',
+  'boot.loadingPct': 'Loading assets... {pct}%',
 
-  'title.main': 'BATTLE CRY',
-  'title.sub': 'AGE OF MYTHS',
-  'title.tagline': 'AGE OF MYTHS  •  Authentic SWF Visuals & Audio',
+  'title.main': 'COMMAND HORIZON',
+  'title.sub': '',
+  'title.tagline': '',
   'title.fullscreen': 'Fullscreen (F)',
   'title.fullscreenExit': 'Exit Fullscreen (F)',
   'title.soundOn': 'Sound: ON',
@@ -18,9 +18,9 @@ const UI_EN_CORE: Record<string, string> = {
   'title.continue': 'CONTINUE CAMPAIGN',
   'title.start': 'START CAMPAIGN',
   'title.survival': 'SURVIVAL / ENDLESS MODE',
-  'title.army': 'ARMY FORMATION',
-  'title.shop': 'BOOSTER PACK SHOP',
-  'title.settings': 'OPTIONS / SETTINGS',
+  'title.army': 'ARMY',
+  'title.shop': 'SHOP',
+  'title.settings': 'SETTINGS',
   'title.newGame': 'New Game - Clear Save',
   'title.footerHint': 'Forge 5-slot units → Arrange 5 FAST/SLOW/HOLD squads → Hit FIGHT to watch the battle!',
 

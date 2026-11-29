@@ -165,7 +165,7 @@ export const UI_EN_SCREENS: Record<string, string> = {
   'settings.resetDefaultsBtn': 'Defaults',
 
   'codex.title': 'CODEX',
-  'codex.intro': 'Battle Cry: Age of Myths features 344 items & creatures, 5 tactical squads, and 10 elemental damage types.',
+  'codex.intro': 'Command Horizon features 344 items & creatures, 5 tactical squads, and 10 elemental damage types.',
   'codex.elementsHdr': '10 Damage & Resistance Types:',
   'codex.rulesHdr': 'Core Combat Mechanics:',
   'codex.rulesBody': '• Damage = max(0, ATK - Res); if total damage ≤ 0, hits deal 0.5 chip damage.\n• Squad Speeds: HOLD (stationary), SLOW (1 cell/step), FAST (2 cells/step).\n• Casters use Casting Time (2s min); Ranged & Artillery use Reload Time.\n• Artillery locks all other slots and occupies multiple grid cells (up to 3×3).',

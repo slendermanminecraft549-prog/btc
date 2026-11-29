@@ -165,7 +165,7 @@ export const UI_VI_SCREENS: Record<string, string> = {
   'settings.resetDefaultsBtn': 'Mặc Định',
 
   'codex.title': 'CẨM NANG CHIẾN THUẬT (CODEX)',
-  'codex.intro': 'Thế giới Battle Cry: Age of Myths sở hữu 344 trang bị & chủng tộc, 5 đội hình chiến thuật và 10 hệ sát thương nguyên tố.',
+  'codex.intro': 'Thế giới Command Horizon sở hữu 344 trang bị & chủng tộc, 5 đội hình chiến thuật và 10 hệ sát thương nguyên tố.',
   'codex.elementsHdr': '10 Hệ Sát Thương & Kháng:',
   'codex.rulesHdr': 'Cơ Chế Chiến Đấu Chính:',
   'codex.rulesBody': '• Sát thương = max(0, Công - Kháng); nếu tổng sát thương ≤ 0 sẽ gây tối thiểu 0.5 sát thương.\n• Tốc độ Đội: GIỮ (đứng yên), CHẬM (tiến 1 ô/nhịp), NHANH (tiến 2 ô/nhịp).\n• Pháp sư dùng Thời gian Niệm (tối thiểu 2s); Xạ thủ & Pháo dùng Thời gian Nạp.\n• Pháo binh khóa các ô trang bị khác và chiếm nhiều ô trên lưới 3×6 (tới 3×3).',

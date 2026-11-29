@@ -4,13 +4,13 @@ import { UI_VI_SCREENS } from './uiScreens.vi';
 import { UI_VI_TUTORIALS_REWARDS } from './uiTutorialsRewards.vi';
 
 const UI_VI_CORE: Record<string, string> = {
-  'app.title': 'Battle Cry: Age of Myths — Tiếng Việt',
-  'boot.loading': 'Đang nạp tài nguyên gốc HiDPI từ SWF...',
-  'boot.loadingPct': 'Đang nạp tài nguyên gốc từ SWF Hồi 1–3... {pct}%',
+  'app.title': 'Command Horizon — Tiếng Việt',
+  'boot.loading': 'Đang nạp tài nguyên...',
+  'boot.loadingPct': 'Đang nạp tài nguyên... {pct}%',
 
-  'title.main': 'BATTLE CRY',
-  'title.sub': 'AGE OF MYTHS',
-  'title.tagline': 'KỶ NGUYÊN THẦN THOẠI  •  Tài nguyên gốc từ SWF',
+  'title.main': 'COMMAND HORIZON',
+  'title.sub': '',
+  'title.tagline': '',
   'title.fullscreen': 'Toàn Màn Hình (F)',
   'title.fullscreenExit': 'Thu Nhỏ (F)',
   'title.soundOn': 'Âm Thanh: BẬT',
@@ -18,9 +18,9 @@ const UI_VI_CORE: Record<string, string> = {
   'title.continue': 'TIẾP TỤC CHIẾN DỊCH',
   'title.start': 'BẮT ĐẦU CHIẾN DỊCH',
   'title.survival': 'CHẾ ĐỘ SINH TỒN / VÔ TẬN',
-  'title.army': 'SỔ ĐỘI HÌNH',
-  'title.shop': 'CỬA HÀNG GÓI THẺ',
-  'title.settings': 'CÀI ĐẶT / TÙY CHỌN',
+  'title.army': 'ĐỘI HÌNH',
+  'title.shop': 'CỬA HÀNG',
+  'title.settings': 'CÀI ĐẶT',
   'title.newGame': 'Chơi Mới - Xóa Lưu',
   'title.footerHint': 'Chế tạo lính 5 ô trang bị → Dàn 5 đội NHANH/CHẬM/GIỮ → Bấm CHIẾN ĐẤU xem trận đánh!',
 
