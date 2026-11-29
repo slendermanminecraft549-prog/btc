@@ -1,0 +1,665 @@
+{
+  "audio": [
+    "MUSIC_INGAME_1",
+    "MUSIC_INGAME_2",
+    "MUSIC_INGAME_3",
+    "MUSIC_INGAME_4",
+    "MUSIC_INTERFACES",
+    "MUSIC_UI_ARMY",
+    "SFX_ACIDRAINSTAFF",
+    "SFX_ARMAGEDDONSTAFF",
+    "SFX_ARMYWALK",
+    "SFX_AZARATIUSAXE",
+    "SFX_BALLISTASHOOT",
+    "SFX_BEHEMOTHATTACK",
+    "SFX_BEHEMOTHMOVE",
+    "SFX_BLAZINGSTAFF",
+    "SFX_BOLTHAMMER",
+    "SFX_BOW",
+    "SFX_BOWHIT",
+    "SFX_CANNON",
+    "SFX_CASH",
+    "SFX_CATAPULT",
+    "SFX_DARK",
+    "SFX_EQUIPITEM",
+    "SFX_FIREBLASTSTAFF",
+    "SFX_FROSTAXE",
+    "SFX_FROSTBITESTAFF",
+    "SFX_GIANTFLAMER",
+    "SFX_HOLYBALL",
+    "SFX_HORSEWALK",
+    "SFX_ICESTORM",
+    "SFX_IMARAIL",
+    "SFX_IMPACT1",
+    "SFX_IMPACT2",
+    "SFX_IMPACT3",
+    "SFX_IMPACT4",
+    "SFX_KAMIKAZE_EXPLOSION",
+    "SFX_LETTER",
+    "SFX_LIGHTNINGSTAFF",
+    "SFX_LIGHTNINGSTAFF_2",
+    "SFX_MELEELOOP",
+    "SFX_MUSKET",
+    "SFX_OKKORAZ",
+    "SFX_ONCLICK",
+    "SFX_PISTOL",
+    "SFX_PLAGUESPIKE",
+    "SFX_PUNCH",
+    "SFX_PUNCH1",
+    "SFX_PYROBLADE",
+    "SFX_ROLLOVER",
+    "SFX_SHIELDIMPACT",
+    "SFX_SHIELDIMPACT1",
+    "SFX_SOLARSTAFF",
+    "SFX_SPELLPROJECTILE",
+    "SFX_STEAMCHARIOTATTACK",
+    "SFX_THUNDERSTORMSTAFF",
+    "SFX_UNTMORI",
+    "SFX_VASSPOTANAXSTAFF",
+    "SFX_WARMACHINEMOVE",
+    "SFX_XONAXSTAFF",
+    "SFX_YASURSTAFF",
+    "SFX_ZAMAROTH",
+    "STINGER_LOSE",
+    "STINGER_WIN"
+  ],
+  "bitmaps": [
+    {
+      "id": 1950,
+      "file": "bmp_1950.png",
+      "tag": 35,
+      "w": 25,
+      "h": 24
+    },
+    {
+      "id": 2012,
+      "file": "bmp_2012.jpg",
+      "tag": 21,
+      "bytes": 182255
+    },
+    {
+      "id": 2358,
+      "file": "bmp_2358.png",
+      "tag": 35,
+      "w": 550,
+      "h": 353
+    },
+    {
+      "id": 2554,
+      "file": "bmp_2554.jpg",
+      "tag": 6,
+      "bytes": 36996
+    },
+    {
+      "id": 2585,
+      "file": "bmp_2585.png",
+      "tag": 35,
+      "w": 69,
+      "h": 69
+    },
+    {
+      "id": 2873,
+      "file": "bmp_2873.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2875,
+      "file": "bmp_2875.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2877,
+      "file": "bmp_2877.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2879,
+      "file": "bmp_2879.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2881,
+      "file": "bmp_2881.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2883,
+      "file": "bmp_2883.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2885,
+      "file": "bmp_2885.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2887,
+      "file": "bmp_2887.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2889,
+      "file": "bmp_2889.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 2891,
+      "file": "bmp_2891.png",
+      "tag": 35,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "id": 3067,
+      "file": "bmp_3067.jpg",
+      "tag": 21,
+      "bytes": 254346
+    },
+    {
+      "id": 3070,
+      "file": "bmp_3070.jpg",
+      "tag": 21,
+      "bytes": 212376
+    },
+    {
+      "id": 3073,
+      "file": "bmp_3073.jpg",
+      "tag": 21,
+      "bytes": 169805
+    },
+    {
+      "id": 3077,
+      "file": "bmp_3077.jpg",
+      "tag": 21,
+      "bytes": 151089
+    },
+    {
+      "id": 3080,
+      "file": "bmp_3080.jpg",
+      "tag": 21,
+      "bytes": 219588
+    },
+    {
+      "id": 3086,
+      "file": "bmp_3086.jpg",
+      "tag": 21,
+      "bytes": 111031
+    },
+    {
+      "id": 3089,
+      "file": "bmp_3089.jpg",
+      "tag": 21,
+      "bytes": 202596
+    },
+    {
+      "id": 3092,
+      "file": "bmp_3092.jpg",
+      "tag": 21,
+      "bytes": 218315
+    },
+    {
+      "id": 3096,
+      "file": "bmp_3096.jpg",
+      "tag": 21,
+      "bytes": 179883
+    },
+    {
+      "id": 3150,
+      "file": "bmp_3150.jpg",
+      "tag": 6,
+      "bytes": 31789
+    },
+    {
+      "id": 3547,
+      "file": "bmp_3547.png",
+      "tag": 35,
+      "w": 800,
+      "h": 600
+    },
+    {
+      "id": 3654,
+      "file": "bmp_3654.png",
+      "tag": 35,
+      "w": 800,
+      "h": 600
+    },
+    {
+      "id": 3664,
+      "file": "bmp_3664.jpg",
+      "tag": 6,
+      "bytes": 102082
+    },
+    {
+      "id": 3666,
+      "file": "bmp_3666.jpg",
+      "tag": 6,
+      "bytes": 100799
+    },
+    {
+      "id": 3668,
+      "file": "bmp_3668.jpg",
+      "tag": 21,
+      "bytes": 473562
+    },
+    {
+      "id": 3730,
+      "file": "bmp_3730.jpg",
+      "tag": 21,
+      "bytes": 15949
+    },
+    {
+      "id": 3737,
+      "file": "bmp_3737.png",
+      "tag": 35,
+      "w": 119,
+      "h": 33
+    },
+    {
+      "id": 3772,
+      "file": "bmp_3772.jpg",
+      "tag": 6,
+      "bytes": 6056
+    },
+    {
+      "id": 3837,
+      "file": "bmp_3837.jpg",
+      "tag": 21,
+      "bytes": 191130
+    },
+    {
+      "id": 3840,
+      "file": "bmp_3840.jpg",
+      "tag": 21,
+      "bytes": 195386
+    },
+    {
+      "id": 3843,
+      "file": "bmp_3843.jpg",
+      "tag": 21,
+      "bytes": 194634
+    },
+    {
+      "id": 3862,
+      "file": "bmp_3862.jpg",
+      "tag": 21,
+      "bytes": 208728
+    },
+    {
+      "id": 3875,
+      "file": "bmp_3875.jpg",
+      "tag": 21,
+      "bytes": 198717
+    },
+    {
+      "id": 3881,
+      "file": "bmp_3881.jpg",
+      "tag": 21,
+      "bytes": 157322
+    },
+    {
+      "id": 3884,
+      "file": "bmp_3884.jpg",
+      "tag": 21,
+      "bytes": 165786
+    },
+    {
+      "id": 4051,
+      "file": "bmp_4051.png",
+      "tag": 35,
+      "w": 800,
+      "h": 309
+    },
+    {
+      "id": 4150,
+      "file": "bmp_4150.jpg",
+      "tag": 21,
+      "bytes": 4644
+    },
+    {
+      "id": 4152,
+      "file": "bmp_4152.jpg",
+      "tag": 21,
+      "bytes": 4661
+    },
+    {
+      "id": 4154,
+      "file": "bmp_4154.jpg",
+      "tag": 21,
+      "bytes": 3047
+    },
+    {
+      "id": 4156,
+      "file": "bmp_4156.jpg",
+      "tag": 21,
+      "bytes": 4382
+    },
+    {
+      "id": 4158,
+      "file": "bmp_4158.jpg",
+      "tag": 21,
+      "bytes": 5355
+    },
+    {
+      "id": 4160,
+      "file": "bmp_4160.jpg",
+      "tag": 21,
+      "bytes": 5064
+    },
+    {
+      "id": 4162,
+      "file": "bmp_4162.jpg",
+      "tag": 21,
+      "bytes": 3845
+    },
+    {
+      "id": 4164,
+      "file": "bmp_4164.jpg",
+      "tag": 21,
+      "bytes": 5687
+    },
+    {
+      "id": 4166,
+      "file": "bmp_4166.jpg",
+      "tag": 21,
+      "bytes": 4985
+    },
+    {
+      "id": 4168,
+      "file": "bmp_4168.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4170,
+      "file": "bmp_4170.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4172,
+      "file": "bmp_4172.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4174,
+      "file": "bmp_4174.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4176,
+      "file": "bmp_4176.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4178,
+      "file": "bmp_4178.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4180,
+      "file": "bmp_4180.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4182,
+      "file": "bmp_4182.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4184,
+      "file": "bmp_4184.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4186,
+      "file": "bmp_4186.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4188,
+      "file": "bmp_4188.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4190,
+      "file": "bmp_4190.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4192,
+      "file": "bmp_4192.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4194,
+      "file": "bmp_4194.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4196,
+      "file": "bmp_4196.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4198,
+      "file": "bmp_4198.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4200,
+      "file": "bmp_4200.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4202,
+      "file": "bmp_4202.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4204,
+      "file": "bmp_4204.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4206,
+      "file": "bmp_4206.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4208,
+      "file": "bmp_4208.jpg",
+      "tag": 6,
+      "bytes": 2031
+    },
+    {
+      "id": 4210,
+      "file": "bmp_4210.jpg",
+      "tag": 6,
+      "bytes": 1601
+    },
+    {
+      "id": 4212,
+      "file": "bmp_4212.jpg",
+      "tag": 6,
+      "bytes": 1616
+    },
+    {
+      "id": 4214,
+      "file": "bmp_4214.jpg",
+      "tag": 6,
+      "bytes": 1309
+    },
+    {
+      "id": 4216,
+      "file": "bmp_4216.jpg",
+      "tag": 6,
+      "bytes": 892
+    },
+    {
+      "id": 4218,
+      "file": "bmp_4218.jpg",
+      "tag": 6,
+      "bytes": 1617
+    },
+    {
+      "id": 4220,
+      "file": "bmp_4220.jpg",
+      "tag": 6,
+      "bytes": 1408
+    },
+    {
+      "id": 4222,
+      "file": "bmp_4222.png",
+      "tag": 35,
+      "w": 55,
+      "h": 55
+    },
+    {
+      "id": 4224,
+      "file": "bmp_4224.jpg",
+      "tag": 6,
+      "bytes": 1718
+    },
+    {
+      "id": 4226,
+      "file": "bmp_4226.jpg",
+      "tag": 21,
+      "bytes": 5207
+    },
+    {
+      "id": 4228,
+      "file": "bmp_4228.jpg",
+      "tag": 21,
+      "bytes": 4434
+    },
+    {
+      "id": 4230,
+      "file": "bmp_4230.jpg",
+      "tag": 21,
+      "bytes": 4875
+    },
+    {
+      "id": 4232,
+      "file": "bmp_4232.jpg",
+      "tag": 21,
+      "bytes": 4985
+    },
+    {
+      "id": 4234,
+      "file": "bmp_4234.jpg",
+      "tag": 21,
+      "bytes": 5580
+    },
+    {
+      "id": 4236,
+      "file": "bmp_4236.jpg",
+      "tag": 21,
+      "bytes": 4157
+    },
+    {
+      "id": 4238,
+      "file": "bmp_4238.jpg",
+      "tag": 21,
+      "bytes": 4759
+    },
+    {
+      "id": 4240,
+      "file": "bmp_4240.jpg",
+      "tag": 21,
+      "bytes": 4416
+    },
+    {
+      "id": 4242,
+      "file": "bmp_4242.jpg",
+      "tag": 21,
+      "bytes": 3162
+    },
+    {
+      "id": 4244,
+      "file": "bmp_4244.jpg",
+      "tag": 21,
+      "bytes": 4616
+    },
+    {
+      "id": 4397,
+      "file": "bmp_4397.jpg",
+      "tag": 6,
+      "bytes": 40469
+    },
+    {
+      "id": 4399,
+      "file": "bmp_4399.png",
+      "tag": 35,
+      "w": 800,
+      "h": 600
+    },
+    {
+      "id": 4407,
+      "file": "bmp_4407.jpg",
+      "tag": 6,
+      "bytes": 43719
+    },
+    {
+      "id": 4412,
+      "file": "bmp_4412.jpg",
+      "tag": 6,
+      "bytes": 21204
+    }
+  ]
+}

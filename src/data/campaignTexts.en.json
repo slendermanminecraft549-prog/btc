@@ -1,0 +1,395 @@
+{
+  "chapters": {
+    "1": {
+      "name": "Heroes",
+      "acts": {
+        "1": "Act 1",
+        "2": "Act 2",
+        "3": "Act 3"
+      }
+    },
+    "2": {
+      "name": "Ashes of Berhyte",
+      "acts": {
+        "1": "2 - Chapter 1"
+      }
+    },
+    "3": {
+      "name": "Age of Myths",
+      "acts": {
+        "1": "3 - Chapter 1"
+      }
+    }
+  },
+  "chapter1EndEpilogue": "Complete silence engulf the scene, not even a gasp comes out of your troops, you all stare down at the demonic bodies as they shrivel into a pile of refuse.\n\nThe Nightmare is finally over.\n\nYou quickly turn around screaming for your men, suddenly remembering the incoming undead swarm, but not a single one is to be seen as if they had vanished from existence, along with your words as not a single sound seemed to escape your mouth.\n\nAs the last speckle of Demonic remains disintegrates into nothingness, the sun rises again over the hills and, finally, sounds of waking birds break the silence.\n\nThe Kingdom is safe once again, thanks to you!",
+  "chapter1CompletedTitle": "CHAPTER 1 COMPLETED!",
+  "stages": {
+    "1": {
+      "name": "The age of peace",
+      "storyPages": [
+        "Hello Sir! I’m Val’Bert, your battle advisor, and this is the Tul kingdom, the land of men. Things have been rather calm around these parts for the past few centuries, ever since the ancient war that brought peace between the people of the unified western countries and the surrounding realms.\n\nEmperor Tuloran would be proud of his legacy, the world now follows order and justice, and it's your duty to ensure that it's honored.",
+        "You are one of the many commanders in training under the new emperor's rules. You brought your young army to a valley near the mountains for their introduction to the way of the battle.\n\nYour story begins here."
+      ],
+      "endStory": "The battle was a breeze, you easily defeated the opposing forces by using a simple pikemen formation. The night is coming, you and your men go to your bed rolls while the defeated party stands guard."
+    },
+    "2": {
+      "name": "Nighttime defense",
+      "storyPages": [
+        "The night is dark and silent, a perfect ending to a great day of training. You slowly succumb to the temptation of slumber when suddenly someone barges in your quarters yelling. 'ORC ATTACK!'"
+      ],
+      "endStory": "The Orcs broke the peace treaty that had been signed since the unification, you send messengers to warn the Emperor while you prepare for another attack."
+    },
+    "3": {
+      "name": "The broken peace",
+      "storyPages": [
+        "As you suspected more Orcs are coming, the first wave must have only been scouts, these appear to be much more suited for battle, hold off the attackers until reinforcement gets here!"
+      ],
+      "endStory": "That went well, all things considered but do not lay down your guard yet, you can still feel unrest in the air. In the debris your men find a barely coherent Human captive, he can only mutter the same words over and over 'Vermin'."
+    },
+    "4": {
+      "name": "Charred lands",
+      "storyPages": [
+        "After some rest, the rescued man started being more coherent. He tells a tale of infectious creatures of the past, a civilization once thought lost, these creatures fear fire and fight in numbers. Shivers pierce the core of your spine at the mere thought of such beasts. Time is of the essence; you put on a brave face and brief your army on the enemy they are about to square up against.",
+        "In order to defend yourself from these vile creatures, you decide to try and recruit some wizards from the lost order that took refuge in the valley. You walk into a charred gravel pit, there used to be a forest here you are certain of it. In the distance you see a cavern with a faint glowing light. As you approach it, you are ambushed by a swarm of shadowy beings."
+      ],
+      "endStory": "Once the dust settles, you venture into the cavern. Two survivors of the Lost order of Wizards are there, wounded and visibly tired but still with a flame in their eyes."
+    },
+    "5": {
+      "name": "Sorcerous rescue",
+      "storyPages": [
+        "You carry the wounded sorcerers toward your settlement, you hear more vermin croakings and chitterings coming from the woods, let’s hope at least one of them is fit for battle."
+      ],
+      "endStory": "The camp is ahead, just a few more hills, you head there hoping your messengers reached the Emperor in time."
+    },
+    "6": {
+      "name": "Magical teamwork",
+      "storyPages": [
+        "You find yourself surrounded by Vermins, the swarm seems unending. If you can survive through this one, the camp is just a dash away."
+      ],
+      "endStory": "You cross the gate of the settlement just in time to see the sun rise over the mountains, in the distance you see it reflect on the shields of half a dozen horsemen. Reinforcement, finally!"
+    },
+    "7": {
+      "name": "The Emperor's support",
+      "storyPages": [
+        "In light of the Orc's actions, the Emperor decreed that any more acts of hostility coming from them would be considered a declaration of war. Before you even get to finish reading the missive you are interrupted by the watchman's bell."
+      ],
+      "endStory": "War being officially declared, the Emperor sends you one of his royal guards to help your army with the offensive. You take as many men as you can muster and head into Orc territory."
+    },
+    "8": {
+      "name": "The Generals",
+      "storyPages": [
+        "You and your troops march through the valley, finally reaching the Orc's camp by sunset. Sounds of war drums start coming down the mountain’s path, they must have somehow been warned of your arrival. You are quickly met by the Orc Generals and their Vermin allies."
+      ],
+      "endStory": "Victory is yours! After the battle, the Orcs seemed to be waking up from a spell, perhaps some investigation needs to be done to understand the motivation behind their attacks. Something feels definitely wrong."
+    },
+    "9": {
+      "name": "The root of the corruption",
+      "storyPages": [
+        "You interrogate the captured Orcs, their elder explains the story of their betrayal by the shaman Ok'Than, selling their clan's servitude to a demon in exchange for unimaginable powers. This is troubling news indeed and must be brought to the Emperor's attention at once, but first, Ok’Than must be dealt with.",
+        "As you and your forces follow the canyon's path into the glowing mountain, the flaming botanical life forms an unsettling, out of this world, decor. The dancing lights uncover mysterious magical runes engraved all over the rocky walls. Suddenly the fire's light start wavering like a flame in the wind, but not even a breeze grazes your cheek.",
+        "You redirect your sight forward and in the once cleared path now stands a silent army of Vermins, led by a shadowy Orc on horse's back. After seconds that felt like hours, the shaman beams a smile at you, then lets out a deafening guttural sound."
+      ],
+      "endStory": "Upon the defeat of the Orc-demon, the mountain starts shaking and crumbling, you and your men rush out of the canyon and down the mountain path. Once in the valley, your troops gaze in awe at the sky, an entire mountain exploding in the night, like magical fireworks. You try your best to join the celebrations but the dying words of the smiling demon haunts your thoughts.\n\n\"I was only the beginning\"\n\nYou and your troops travel back toward the Emperor's kingdom, head filled with stories of your battles and eventual victory over the forces of evil. Justice and good prevailed over the Demon, bards will sing tales of your deed for centuries to come."
+    },
+    "10": {
+      "name": "Turning over a new leaf",
+      "storyPages": [
+        "Many seasons have passed since the uncovering of the demon's nefarious plans, our Kingdom and the surrounding countries have been on edge, preparing for the next demonic attack. Since you and your army were at the ones who thwarted their previous attempt, the Emperor has put a lot of trust in your capacity to overcome the coming threat.",
+        "After the word got out of your heroic deed, armies from across the land started coming in to witness firsthand what kind of power it takes to beat the demons, you are now the benchmark for all armies to compare to."
+      ],
+      "endStory": "You congratulate the challengers on a great battle, a courageous attempt but it just wasn't enough to outclass your forces."
+    },
+    "11": {
+      "name": "Of Orcs and Men",
+      "storyPages": [
+        "Cooperation between Orcs and Humans is now more common, they have proved themselves to be valiant warriors and valuable allies."
+      ],
+      "endStory": "Orcs and Humans fighting alongside each other are a force to be reckoned with, you managed to win this round but there is a bright future for this alliance."
+    },
+    "12": {
+      "name": "Human engineering",
+      "storyPages": [
+        "The human engineers have been hard at work, perfecting new war machines to help turn the tide against the forces of evil. Today you square off against the latest in human ingenuity, try to keep them from breaking everything."
+      ],
+      "endStory": "You feel safer knowing that the next time you see these, they will not be aiming at you or the town you are protecting."
+    },
+    "13": {
+      "name": "Steam powered madness",
+      "storyPages": [
+        "The engineers have not said their last word, there is still some experimental constructs to try out against you."
+      ],
+      "endStory": "These machines will be of great use on the battlefield, they show terrifying potential for mass destruction and will be a perfect addition to many armies."
+    },
+    "14": {
+      "name": "Facing the Highlands",
+      "storyPages": [
+        "Today's challengers are from the Northern Kingdoms, while noble fighters, they are not known for finesse or subtlety."
+      ],
+      "endStory": "Simple, yet effective. There is definitely a place for brute force strategies, let's keep this in mind."
+    },
+    "15": {
+      "name": "Knightly challenge",
+      "storyPages": [
+        "You are gaining more and more attention, one of the neighboring counties sent in their royal forces to challenge you."
+      ],
+      "endStory": "This impressive victory over such an elite force will certainly reach the attention of the Emperor."
+    },
+    "16": {
+      "name": "Glory for a price",
+      "storyPages": [
+        "Attracted by a chance at glory, a bunch of renegade mercenaries decided to challenge your forces."
+      ],
+      "endStory": "The best armor money can buy is not enough if you don't have a great strategy to back it up."
+    },
+    "17": {
+      "name": "Orcish pride",
+      "storyPages": [
+        "Many of the Orc clans have been rebuilding their forces in their homeland, still hungry for revenge against the demonic hordes."
+      ],
+      "endStory": "This display of strength against the organized Orcish forces solidifies your standing in the Kingdom, perhaps it's time to move on to bigger things."
+    },
+    "18": {
+      "name": "Royal contention",
+      "storyPages": [
+        "In light of your progress, you decide to challenge the Emperor's forces. You will have to defeat the current contenders before being granted the chance to face the royal army."
+      ],
+      "endStory": "That was quite a fight, both forces showed great tactical prowess. The former contenders bow to you and your men in respect, you are now ready to face the Emperor's Army."
+    },
+    "19": {
+      "name": "The Empire",
+      "storyPages": [
+        "The Emperor is greatly impressed with the strength displayed in your last bout, you are given the opportunity to face the Royal Army."
+      ],
+      "endStory": "The Emperor is astonished of your victory, he knew of your potential to be a great war commander, but never would he have expected you to outsmart him and overpower his forces, at least not so soon.\nIt's a pleasant surprise, though. He is glad to have such powerful allies and feels the battle against the Demonic hordes may not be lost after all.\n\nYour victory proved him right in the end, you and the other war commanders have trained hard, he will not be alone in the upcoming battle.\n\nYou are awarded the leadership of the defense against further Demonic attacks, the people's fate now lies in your hands!"
+    },
+    "20": {
+      "name": "The invasion begins",
+      "storyPages": [
+        "The sound of the tower bells thunders across the night, villagers taken from their sleep scatter in the alleys, looking for safety for them and their loved ones. A small boy trips and falls, confused and separated from his family. You gently help him up on his feet and point him the way to the castle.",
+        "In the panic, you and your men stand calmly, you've all been preparing hard for this, time to put it all to test. You look proudly at your army one last time then head for the observation tower while they walk toward the village's gate."
+      ],
+      "endStory": "It had been quite a while since your last encounter with the Vermins, you must admit, you didn't miss the stench one bit."
+    },
+    "21": {
+      "name": "A new threat",
+      "storyPages": [
+        "As your men take some respite from the battle, they are quickly interrupted by vile, unnatural sounds coming from the vermin's lifeless bodies. Skeletal figures start emerging from the fallen enemies, the sound of ripping flesh and crackling bones is even more nauseating than the putrid smell.",
+        "By the time your men are back in formation, there already is an army of unholy risen creatures before them, joined by those who caused their return."
+      ],
+      "endStory": "You send your army to scout the surroundings to make sure no more surprises happen tonight. Once satisfied, you head back to town to reassure the townsfolk."
+    },
+    "22": {
+      "name": "Treachery",
+      "storyPages": [
+        "The villagers are bustling around town, trying to keep their minds off the previous night's events. Most remain calm nevertheless, knowing they are in security with your army protecting the town.",
+        "On the other hand, some have been agitated since the attack, as if it had awoken some kind of madness. In the midst of the busy afternoon, a loud explosion shakes the entire village. Better do some damage control."
+      ],
+      "endStory": "You manage to minimize the damage on the town and lock up the instigators of the riot, looks like some sort of demonic cult."
+    },
+    "23": {
+      "name": "Inside job",
+      "storyPages": [
+        "As if the Demonic uprising wasn't enough, now we have to worry about inside dissidence, great.",
+        "Down in jail, in the middle of questioning, all the silent captives burst out laughing maniacally. Not even seconds after, panicked screams inundate the town; the Vermins breached in."
+      ],
+      "endStory": "You secure the area and pull up the bridge, nobody enters or leaves until you figure this out."
+    },
+    "24": {
+      "name": "Isolation",
+      "storyPages": [
+        "The streets are littered in wounded villagers, without your swift actions the town would have been razed within the hour. With the moat isolating the town, priority is to tend to the injured. Each and every one of them are carefully carried to the healer's compound.",
+        "You oversee the operation from atop the observation tower, keeping a watchful eye on both the horizon, in case of coming assaults, and the streets, hoping no more cultists are out there.",
+        "You jerk your head to the side as an arrow grazes your cheek, you peer down to see an army of swamp creatures emerging from the moat's water."
+      ],
+      "endStory": "The town's population can't take much more of this, time to go on the offensive."
+    },
+    "25": {
+      "name": "The undeath squad",
+      "storyPages": [
+        "After a week of isolation, most of the town's supplies that had not been destroyed by the Vermins have been used to tend to the injured; this all needs to end soon.",
+        "While the last few of your wounded men heal, the rest build up basic defense mechanism in case of another attack, time to  set the offensive plan in motion. Your scouts report a small squadron of Undeads coming from the mountains heading this way. You lead your troops to intercept them."
+      ],
+      "endStory": "The Undead forces are gaining in strength, if you don't stop all of this soon, it may be too late."
+    },
+    "26": {
+      "name": "Sudden death",
+      "storyPages": [
+        "The closer you get to the source of the evil, the more twisted the nature gets all around you, as if the unholy magic used by the demons corrupted the very core of the land. The once great forest that populated the valley now seem wicked, the trees almost look like they are in pain. Even the woodland creatures have fled their homes.",
+        "You feel uneasy, as if the trees are watching you. Who knows, with this foul magic maybe they are, and if they aren't, who's eyes are these?"
+      ],
+      "endStory": "The explosion set the withered trees on fire, creating an horrible wildfire all across the valley."
+    },
+    "27": {
+      "name": "Cult sorcery",
+      "storyPages": [
+        "You rush out, barely escaping the colossal furnace, only to run straight into an undead gathering, as if they were waiting for you.",
+        "It was a trap!"
+      ],
+      "endStory": "You peer into the horizon over the hill, stumbling fresh undeads as far as the eye can see."
+    },
+    "28": {
+      "name": "Unknightly challenge",
+      "storyPages": [
+        "The Undead forces seem to be guarding something at the center of a crevasse. You hack your way through hordes of mindless revenants, they don't offer much resistance initially, but they appear to gain in strength and voracity over time.",
+        "After thinning most of the undead army, you finally get to set your sight on the source of the problem. In the center of all of this stands a demon channeling some kind of portal. Your army attempts to rush it but they are cut off by Undead horsemen."
+      ],
+      "endStory": "You must make haste and stop the demon, you may not survive another round of summoning."
+    },
+    "29": {
+      "name": "The End",
+      "storyPages": [
+        "As the final blow is dealt to the unholy knights you notice a change in the demon's incantations, within seconds you feel the ground trembling and hear roars in the distance. The demon is calling for his soldiers, you have one chance to end it all or you will be soon overwhelmed.",
+        "Quickly your men assume the offensive formation and charge to interrupt the channeling.",
+        "The portal indeed closes but it's too late, you now stand before much worse than a demon."
+      ],
+      "endStory": "Complete silence engulf the scene, not even a gasp comes out of your troops, you all stare down at the demonic bodies as they shrivel into a pile of refuse.\n\nThe Nightmare is finally over.\n\nYou quickly turn around screaming for your men, suddenly remembering the incoming undead swarm, but not a single one is to be seen as if they had vanished from existence, along with your words as not a single sound seemed to escape your mouth.\n\nAs the last speckle of Demonic remains disintegrates into nothingness, the sun rises again over the hills and, finally, sounds of waking birds break the silence.\n\nThe Kingdom is safe once again, thanks to you!"
+    },
+    "30": {
+      "name": "A brave new world",
+      "storyPages": [
+        "Welcome to new Tulora! Years have gone by since the Demonic Invasion, the kingdom has since taken a grip back onto its destiny.",
+        "The world feels much more polarized than ever before, several new factions started making themselves known and ancient orders found new blood, for better or for worse."
+      ],
+      "endStory": "You discouraged the attackers from further aggression, perhaps they will think twice about testing you next time."
+    },
+    "31": {
+      "name": "Darkest nights",
+      "storyPages": [
+        "The demons may be banished, but the portal left a deep scar of its passage, creatures of the night remained and ancient curses found their way back to our world. The nights have not been safe for anyone in a long time."
+      ],
+      "endStory": "The cursed creatures flee in the night, they will return one day, but for now your citizens are safe."
+    },
+    "32": {
+      "name": "A new mission",
+      "storyPages": [
+        "Rumours of a new order of the Baxian Cult have been floating about the kingdom for a while now, at first as more of an old wives' tale, but the sources have been more and more credible. Unwilling to take the risk of another disaster, the Emperor sends you and your best men to investigate the claims.",
+        "You head toward Nataobeth's ruin, crossing the swamp you encounter its less than hospitable denizen."
+      ],
+      "endStory": "You quickly dispatch the swamp beasts and hastily head for Nataobeth before more come your way."
+    },
+    "33": {
+      "name": "Dead man speaks no tale",
+      "storyPages": [
+        "The city-tomb of Nataobeth is devoid of any sound and light, you and your army quickly scout the entire town: not a sign of life.",
+        "After a few hours of surveillance, you are ready to head back to town, glad that it was only a false alarm. As you turn around to head for the exit, you are quickly cut off my shadowy hooded figures."
+      ],
+      "endStory": "Before you could investigate on how the cultists escaped your initial search of the area, you feel a supernatural presence."
+    },
+    "34": {
+      "name": "Purification",
+      "storyPages": [
+        "A bright light blinds you, the only thing you can make up is a winged figure slowly coming down toward you.",
+        "A piercing sound brings you to your knees, the figure speaks in tongues you cannot comprehend, but you manage to discern a few words 'all... humans... fault...'"
+      ],
+      "endStory": "In the distance, you see another flight of Angels coming your way. As you brace for impact you feel incredible power on your shoulder."
+    },
+    "35": {
+      "name": "The plot thickens",
+      "storyPages": [
+        "You stand before a mighty Angelic General, he informs you of Oryth's secret rebuilding, just as the Emperor most feared. It's corrupting his angel's thoughts, making them act erratic. There is nothing you can do for them, they have given into the corruption."
+      ],
+      "endStory": "The General nods in mourning as the last of the corrupted Angels fall. It had to be done."
+    },
+    "36": {
+      "name": "More than meets the eye",
+      "storyPages": [
+        "The general lifts the mystic veil that covers the city, revealing much more life than initially believed. Rustled by their uncovering, a gang of cultists lunge for your throat."
+      ],
+      "endStory": "The mob seemed to be protecting the church's ruins, as you get closer to it you can hear rumbling coming from its depths."
+    },
+    "37": {
+      "name": "Demonic outburst",
+      "storyPages": [
+        "The rumblings come to an end in a spectacular explosion, demons and cultists rush out of the dust cloud and attack you."
+      ],
+      "endStory": "Demons! The Baxian ritual seems far more along than you ever thought."
+    },
+    "38": {
+      "name": "The ritual",
+      "storyPages": [
+        "Finally reaching the ritual room, you find demons and fallen angels working on a demonic ritual, once they notice your presence, they only smile. 'You are too late'"
+      ],
+      "endStory": "Upon striking the demon, the Monolith explodes, letting out immense energy. The entire catacombs are filled in a thick dark light. \n\nYou fall on your knees, the light seems to drain your life force away. As you collapse on the floor, you no longer feel alone in the room, a strong presence fills the air around you. \n\nThe Monolith's shattering let out four unspeakable evil upon our world."
+    },
+    "39": {
+      "name": "Rhigar's clan",
+      "storyPages": [
+        "You stand in the center of a deserted forest settlement, weeks have passed since you first took your first step in these mysterious nameless woods and this is the first form of civilisation you encounter.",
+        "As you rummage through the hovels looking for a sign of recent activity, you quickly realize you tread on dangerous grounds."
+      ],
+      "endStory": "The ambush party vanishes in a thick smoke cloud as quickly as they appeared."
+    },
+    "40": {
+      "name": "The first Invasion",
+      "storyPages": [
+        "You hear the growling of thousands of creatures in the distance, Zamaroth's army is slowly entering our realm.",
+        "You carefully approach the source of the commotion; the invasion has begun."
+      ],
+      "endStory": "You dispatch the invaders, but before you can even catch your breath you realise that these were only the first wave; you stand before a sea of hellish creatures."
+    },
+    "41": {
+      "name": "The Liberation",
+      "storyPages": [
+        "For months now you have been sieging the Reptialian capital, waiting for the right time to strike. As dusk settles over the mountains a loud explosion shakes the foundation of your camp.",
+        "You and your men spring into your combat position, something is happening, something is coming."
+      ],
+      "endStory": "You manage to defend yourself from the massive Reptilian mob but are unsuccessful at stopping them all, most simply run past you and disappear into the swamp."
+    },
+    "42": {
+      "name": "Aodan's Folly",
+      "storyPages": [
+        "You walk around piles of lifeless bodies, victims of Aodan's challenge. A warm breeze graze your face, the mixture of blood and grease turns your stomach over.",
+        "Soon it will be your turn, soon you will get to prove your worth over the tireless mechanical army, soon the bounty may be yours."
+      ],
+      "endStory": "You stand tall before the human mechanic, holding the severed head of his largest creation. He throws you a bag of gold with the largest of grins; you gave him a reason to up the ante."
+    },
+    "43": {
+      "name": "Assassination fallouts",
+      "storyPages": [
+        "Cries and gasps echo through the entire city. The King is dead, shot in the middle of a speech. The crowd quickly disperses erratically into the alleys not wishing to be the next victim of the invisible archer.",
+        "Your scouts notice wandering gypsies on the outskirts of the forest far down the valley, they could not have anything to do with this, could they?"
+      ],
+      "endStory": "These were no common vagrants! You and your troops chase them down but eventually lose them in the forest."
+    },
+    "44": {
+      "name": "Rise of an Immortal",
+      "storyPages": [
+        "A festival of eerie lights bathe the night sky above the Ruins of Nataobeth, the source of the magic kneels before a shadowy figure.",
+        "The fallen Sovereign of the once great city of Nataobeth, King Yasur, holds himself on his sword as dark magic is infused in his body. Once the ritual is over, no sign of humanity is left in his eye, only darkness."
+      ],
+      "endStory": "The small army of risen creatures fall to your feet, but the necromancer was only warming up, now may be a good time to retreat before joining his ranks... in death."
+    },
+    "45": {
+      "name": "Assault on Dyn'Tur",
+      "storyPages": [
+        "A massive heat wave is hitting the coast of Dyn'tur, the horizon shimmers under the midday sun; even rocky formations look like they are dancing flames, slowly creeping toward the city.",
+        "You gaze at the hypnotizing moving shapes as they slowly come into focus, something feels wrong. The sound of the alarm bells snaps you out of your daydream, Azarathius' pyromancer army is at the city's gate."
+      ],
+      "endStory": "The city is shaken up from the blow of Azarathius' terrifying magic, the council sends out a distraction to buy enough time to finish the protection spell."
+    },
+    "46": {
+      "name": "The Sea King's Answer",
+      "storyPages": [
+        "Azarathius' magical heatwave tricked the sea savages, he managed to sneak your army and his pyromancers right to their doorstep. The ancestral city is in shambles, but not destroyed yet.",
+        "The gates open up and let out a horde of warriors, you must keep them from reaching Azarathius, the spell must be completed, the city must be destroyed."
+      ],
+      "endStory": "You successfully thwarted the assault and allowed Azarathius to finish his incantation. He hurls a massive fireball toward the city, upons contact everything is bathed in blinding light, it seems as if Dyn'Tur has been disintegrated."
+    },
+    "47": {
+      "name": "Oryth's Stand",
+      "storyPages": [
+        "For weeks now Oryth has been active, you've been trying to keep the invaders under control and for the most part have succeeded, but your forces tire.",
+        "Reinforcement should be coming soon, any day now. Hope fills your heart as you hear horses in the distance, until you realize it's coming from the portal."
+      ],
+      "endStory": "The monolith has started summoning more powerful creatures, it's only a matter of time until you are overran; perhaps this is as good time as any to start praying."
+    },
+    "48": {
+      "name": "Oryth's Stand",
+      "storyPages": [
+        "Zamaroth stands by the great monolith as imps and demons flood our realm. The night is pitch black, as if the portal absorbs the light coming from the moon and stars.",
+        "The angelic forces led by Supreme Commander Imra'Ilh are already charging, clearing you a path to Zamaroth. This is it, you must end this here. The future of humanity rests on your shoulders."
+      ],
+      "endStory": "Zamaroth staggers from your hit, giving you the opportunity to strike the monolith. As you dash toward the stone, crisply gripping your weapon, you are filled with memories of what this war cost your people, and of imagery of what awaits them if you fail.\nAs expected Zamaroth did not remain stunned for long, he beheads a few of your soldiers, enraged by the mere thought of getting caught off guard by a human, until he finally notices how long he had been incapacitated and what it allowed you to do..\nWith incredible force, he hurls his massive sword at you; you cannot be allowed to reach the monument.\nCarried by the hopes of your people you artfully dodge the flying blade and thrust your own into the core of the sinister monolith. Small cracks start forming around the perforation, then races all across the entire monument almost at the speed of light.\nOryth’s shell explodes, uncovering a rift through our reality which starts absorbing every creature it summoned, as if their anchor into this world could no longer hold them.\nYou raise your eyes to the sky to see the departure of your angelic allies; your destiny has been fulfilled, Tuloran, a new day is upon you."
+    }
+  }
+}

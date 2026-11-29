@@ -1,0 +1,395 @@
+{
+  "chapters": {
+    "1": {
+      "name": "Anh Hùng",
+      "acts": {
+        "1": "Hồi 1",
+        "2": "Hồi 2",
+        "3": "Hồi 3"
+      }
+    },
+    "2": {
+      "name": "Tro Tàn Berhyte",
+      "acts": {
+        "1": "2 - Chương 1"
+      }
+    },
+    "3": {
+      "name": "Kỷ Nguyên Thần Thoại",
+      "acts": {
+        "1": "3 - Chương 1"
+      }
+    }
+  },
+  "chapter1EndEpilogue": "Một sự im lặng tuyệt đối bao trùm khắp chiến trường, đến cả một tiếng thở dốc từ binh sĩ của ngài cũng không có; tất cả đều sững sờ nhìn xuống những xác quỷ đang teo tóp lại thành một đống tro tàn.\n\nCơn ác mộng cuối cùng cũng đã chấm dứt.\n\nNgài vội vã quay lại, định hét lên gọi thuộc hạ khi chợt nhớ tới bầy Xác Sống đang kéo đến, nhưng chẳng thấy một bóng dáng nào — như thể chúng đã tan biến khỏi thế gian cùng với tiếng gọi không thể thốt thành lời của ngài.\n\nKhi những mảnh tàn tích cuối cùng của Ác Quỷ hóa thành hư vô, mặt trời lại ló dạng trên những ngọn đồi và cuối cùng, tiếng chim hót buổi sớm phá tan bầu không khí tĩnh lặng.\n\nVương quốc một lần nữa được bình yên, tất cả là nhờ công của ngài!",
+  "chapter1CompletedTitle": "HOÀN THÀNH CHƯƠNG 1!",
+  "stages": {
+    "1": {
+      "name": "Kỷ nguyên hòa bình",
+      "storyPages": [
+        "Xin chào Ngài! Tôi là Val'Bert, quân sư chiến trận của ngài, và đây là vương quốc Tul — vùng đất của loài người. Mọi thứ nơi đây đã khá yên bình suốt nhiều thế kỷ qua, kể từ cuộc chiến cổ đại mang lại hòa bình giữa liên minh các nước phương Tây và những cõi lân cận.\n\nHoàng đế Tuloran hẳn sẽ tự hào về di sản của mình; thế giới giờ đây vận hành theo trật tự và công lý, và bổn phận của ngài là bảo đảm điều đó luôn được tôn trọng.",
+        "Ngài là một trong nhiều chỉ huy đang rèn luyện dưới triều đại của tân hoàng đế. Ngài đã dẫn đội quân trẻ của mình đến một thung lũng gần dãy núi để làm quen với nghệ thuật chiến tranh.\n\nCâu chuyện của ngài bắt đầu từ đây."
+      ],
+      "endStory": "Trận đánh diễn ra nhẹ nhàng, ngài dễ dàng đánh bại lực lượng đối phương bằng một đội hình giáo binh đơn giản. Màn đêm buông xuống, ngài và binh sĩ về lều nghỉ ngơi trong khi bên thua trận đứng gác."
+    },
+    "2": {
+      "name": "Phòng thủ trong đêm",
+      "storyPages": [
+        "Màn đêm tối đen và tĩnh lặng, khép lại một ngày thao luyện tuyệt vời. Ngài vừa dần chìm vào giấc ngủ thì bất ngờ có người xông thẳng vào doanh trại hét lớn: \"LŨ ORC TẤN CÔNG!\""
+      ],
+      "endStory": "Lũ Orc đã xé bỏ hiệp ước hòa bình được ký kết từ thuở thống nhất; ngài phái người đưa tin cấp báo cho Hoàng đế trong lúc chuẩn bị đón đợt tấn công tiếp theo."
+    },
+    "3": {
+      "name": "Hòa ước tan vỡ",
+      "storyPages": [
+        "Đúng như ngài dự đoán, thêm nhiều quân Orc nữa đang kéo tới — đợt đầu hẳn chỉ là quân trinh sát. Đám này có vẻ thiện chiến hơn nhiều, hãy cầm chân kẻ thù cho tới khi viện binh đến nơi!"
+      ],
+      "endStory": "Mọi chuyện nhìn chung diễn ra suôn sẻ, nhưng đừng vội lơ là cảnh giác — ngài vẫn cảm nhận được sự bất an trong không khí. Giữa đống đổ nát, binh sĩ tìm thấy một tù binh loài người gần như mất trí, anh ta chỉ lẩm bẩm lặp đi lặp lại một từ duy nhất: \"Chuột Quái\"."
+    },
+    "4": {
+      "name": "Vùng đất cháy rụi",
+      "storyPages": [
+        "Sau khi nghỉ ngơi đôi chút, người đàn ông được giải cứu đã tỉnh táo hơn. Anh ta kể về những sinh vật mang mầm bệnh từ quá khứ — một giống loài từng bị tưởng là đã tuyệt diệt; lũ quái vật này sợ lửa và chiến đấu theo bầy đàn đông đúc. Cả sống lưng ngài lạnh toát chỉ khi nghĩ tới thứ quái thú đó. Thời gian không còn nhiều; ngài giữ vẻ điềm tĩnh, trấn an và phổ biến cho quân đội về kẻ địch sắp phải đối mặt.",
+        "Để tự vệ trước lũ sinh vật gớm ghiếc này, ngài quyết định tìm cách chiêu mộ các pháp sư thuộc Hội Pháp Sư Thất Truyền đang ẩn náu trong thung lũng. Ngài bước vào một hố sỏi cháy đen — ngài chắc chắn nơi đây từng là một khu rừng. Phía xa thấp thoáng một hang động hắt ra ánh sáng mờ ảo. Khi tiến lại gần, ngài bất ngờ bị phục kích bởi một bầy sinh vật bóng tối."
+      ],
+      "endStory": "Khi lớp bụi lắng xuống, ngài tiến vào trong hang động. Hai người sống sót của Hội Pháp Sư Thất Truyền đang ở đó, thương tích đầy mình và kiệt sức thấy rõ, nhưng ngọn lửa ý chí vẫn rực cháy trong đôi mắt họ."
+    },
+    "5": {
+      "name": "Giải cứu pháp sư",
+      "storyPages": [
+        "Ngài dìu các pháp sư bị thương hướng về khu doanh trại; tiếng rít và lục cục của bầy Chuột Quái ngày càng vang vọng khắp cánh rừng. Mong rằng ít nhất một người trong số họ vẫn còn đủ sức chiến đấu."
+      ],
+      "endStory": "Doanh trại đã ở ngay phía trước, chỉ còn cách vài ngọn đồi nữa thôi; ngài gấp rút tiến về đó với hy vọng sứ giả đã kịp báo tin tới Hoàng đế."
+    },
+    "6": {
+      "name": "Hiệp đồng ma thuật",
+      "storyPages": [
+        "Ngài rơi vào vòng vây của bầy Chuột Quái, số lượng của chúng dường như vô tận. Nếu vượt qua được trận này, doanh trại chỉ còn cách một chặng nước rút."
+      ],
+      "endStory": "Ngài vượt qua cổng doanh trại vừa đúng lúc bình minh ló rạng trên dãy núi; từ phía xa, ánh nắng phản chiếu lấp lánh trên khiên của nửa tá kỵ binh. Cuối cùng viện binh cũng tới!"
+    },
+    "7": {
+      "name": "Chi viện của Hoàng đế",
+      "storyPages": [
+        "Trước hành động của lũ Orc, Hoàng đế ban chiếu chỉ rằng mọi hành vi thù địch tiếp theo từ phía chúng sẽ bị coi là tuyên chiến. Ngài còn chưa kịp đọc hết mật thư thì tiếng chuông báo động từ tháp canh đã vang lên dồn dập."
+      ],
+      "endStory": "Chiến tranh đã chính thức bùng nổ, Hoàng đế cử một cận vệ hoàng gia tới hỗ trợ quân đội của ngài mở cuộc phản công. Ngài tập hợp tối đa binh lực có thể rồi tiến thẳng vào lãnh địa của lũ Orc."
+    },
+    "8": {
+      "name": "Các Tướng Lĩnh",
+      "storyPages": [
+        "Ngài cùng binh sĩ hành quân xuyên qua thung lũng và cuối cùng cũng tới trại Orc lúc hoàng hôn. Tiếng trống trận rền vang từ con đường trên núi đổ xuống — bằng cách nào đó chúng đã được báo trước về sự xuất hiện của ngài. Ngay lập tức, các Tướng Lĩnh Orc cùng đồng minh Chuột Quái xuất trận nghênh chiến."
+      ],
+      "endStory": "Chiến thắng thuộc về ngài! Sau trận chiến, lũ Orc trông như vừa bừng tỉnh khỏi một cơn mê hoặc; có lẽ cần điều tra kỹ để hiểu động cơ đằng sau các cuộc tấn công của chúng. Chắc chắn có điều gì đó rất bất thường."
+    },
+    "9": {
+      "name": "Cội nguồn tha hóa",
+      "storyPages": [
+        "Ngài thẩm vấn những tên Orc bị bắt; trưởng lão của chúng kể lại câu chuyện về sự phản bội của pháp sư Ok'Than, kẻ đã bán cả bộ tộc làm nô lệ cho một con quỷ để đổi lấy sức mạnh không tưởng. Đây thực sự là tin dữ cần lập tức trình báo Hoàng đế, nhưng trước hết phải xử lý Ok'Than.",
+        "Khi ngài cùng đại quân men theo hẻm núi tiến vào ngọn núi phát sáng, những thảm thực vật bốc cháy tạo nên một khung cảnh rùng rợn, quái dị như đến từ thế giới khác. Ánh lửa nhảy múa soi lộ những cổ tự ma thuật bí ẩn khắc khắp vách đá. Đột nhiên ánh lửa chao đảo như ngọn nến trước gió, dù chẳng hề có lấy một cơn gió thoảng qua má ngài.",
+        "Ngài hướng tầm mắt về phía trước: trên con đường vốn quang đãng nay sừng sững một đạo quân Chuột Quái im lìm, dẫn đầu bởi một tên Orc u ám cưỡi ngựa. Sau vài giây dài tựa hàng giờ, tên pháp sư nhe răng cười man rợ với ngài rồi gầm lên một tiếng chói tai rợn người."
+      ],
+      "endStory": "Ngay khi tên pháp sư Orc hóa quỷ gục ngã, cả ngọn núi bắt đầu rung chuyển và sụp đổ; ngài cùng binh sĩ vội vã tháo chạy khỏi hẻm núi xuống đường mòn. Khi đã ra tới thung lũng, toàn quân ngước nhìn lên bầu trời trong kinh ngạc: cả ngọn núi nổ tung giữa màn đêm tựa một màn pháo hoa ma thuật. Ngài cố gắng hòa chung niềm vui ăn mừng, nhưng lời trăng trối của con quỷ đang mỉm cười vẫn ám ảnh tâm trí ngài.\n\n\"Ta mới chỉ là khởi đầu thôi\"\n\nNgài cùng binh sĩ quay trở về kinh thành của Hoàng đế, đầu óc đầy ắp ký ức về những trận chiến và thắng lợi cuối cùng trước thế lực tà ác. Chính nghĩa và thiện lương đã chiến thắng Ác Quỷ; các thi sĩ sẽ còn ca tụng chiến công của ngài suốt nhiều thế kỷ tới."
+    },
+    "10": {
+      "name": "Bước sang trang mới",
+      "storyPages": [
+        "Nhiều mùa đã trôi qua kể từ khi âm mưu thâm độc của lũ quỷ bị phanh phui; Vương quốc của chúng ta cùng các nước lân cận luôn trong tình trạng cảnh giác cao độ, ráo riết chuẩn bị cho cuộc xâm lăng tiếp theo của Ác Quỷ. Vì ngài và đội quân của mình chính là những người đã đập tan mưu đồ trước đó của chúng, Hoàng đế đặt trọn niềm tin vào khả năng vượt qua hiểm họa sắp tới của ngài.",
+        "Sau khi danh tiếng về chiến công anh hùng của ngài lan rộng, các đội quân từ khắp mọi miền bắt đầu tìm đến để tận mắt chứng kiến thứ sức mạnh nào mới đủ sức đánh bại Ác Quỷ; ngài giờ đây trở thành chuẩn mực để mọi đạo quân so tài."
+      ],
+      "endStory": "Ngài chúc mừng những người thách đấu vì một trận chiến quả cảm — một nỗ lực đáng khen nhưng vẫn chưa đủ để vượt qua quân đội của ngài."
+    },
+    "11": {
+      "name": "Orc và Loài Người",
+      "storyPages": [
+        "Sự hợp tác giữa Orc và Loài Người giờ đây ngày càng phổ biến; họ đã chứng tỏ mình là những chiến binh dũng mãnh và đồng minh đáng giá."
+      ],
+      "endStory": "Orc và Loài Người sát cánh chiến đấu tạo thành một lực lượng đáng gờm; ngài đã giành thắng lợi trong trận giao hữu này, nhưng tương lai tươi sáng đang chờ đợi liên minh ấy."
+    },
+    "12": {
+      "name": "Kỹ nghệ Loài Người",
+      "storyPages": [
+        "Các kỹ sư loài người đã miệt mài chế tạo, hoàn thiện những cỗ máy chiến tranh mới nhằm giúp xoay chuyển cục diện trước thế lực tà ác. Hôm nay ngài sẽ đối đầu với thành quả mới nhất từ trí tuệ loài người — cố đừng để chúng phá nát mọi thứ."
+      ],
+      "endStory": "Ngài cảm thấy an tâm hơn nhiều khi biết lần tới gặp lại những cỗ máy này, nòng pháo của chúng sẽ không chĩa vào ngài hay thị trấn mà ngài đang bảo vệ."
+    },
+    "13": {
+      "name": "Cuồng nộ hơi nước",
+      "storyPages": [
+        "Các kỹ sư vẫn chưa tung ra hết bài tẩy; họ vẫn còn vài cỗ máy thử nghiệm muốn đem ra thử sức với ngài."
+      ],
+      "endStory": "Những cỗ máy này sẽ cực kỳ hữu dụng trên chiến trường; chúng cho thấy tiềm năng hủy diệt hàng loạt đáng kinh ngạc và sẽ là sự bổ sung hoàn hảo cho nhiều quân đoàn."
+    },
+    "14": {
+      "name": "Chạm trán Cao Nguyên",
+      "storyPages": [
+        "Những người thách đấu hôm nay đến từ Các Vương Quốc Phương Bắc; tuy là những chiến binh cao quý, họ lại không nổi tiếng về sự khéo léo hay tinh tế."
+      ],
+      "endStory": "Đơn giản mà hiệu quả. Chiến thuật lấy sức mạnh thuần túy đè bẹp đối phương chắc chắn vẫn có chỗ đứng riêng, hãy ghi nhớ điều này."
+    },
+    "15": {
+      "name": "Thử thách kỵ sĩ",
+      "storyPages": [
+        "Ngài ngày càng thu hút nhiều sự chú ý; một trong các lãnh địa láng giềng đã phái lực lượng tinh nhuệ hoàng gia tới thách đấu ngài."
+      ],
+      "endStory": "Chiến thắng ấn tượng trước một đạo quân tinh nhuệ như vậy chắc chắn sẽ thấu tới tai Hoàng đế."
+    },
+    "16": {
+      "name": "Vinh quang mua bằng vàng",
+      "storyPages": [
+        "Bị hấp dẫn bởi cơ hội giành vinh quang, một toán lính đánh thuê bất hảo quyết định thách thức quân đội của ngài."
+      ],
+      "endStory": "Bộ giáp đắt giá nhất có thể mua bằng tiền cũng chẳng đủ nếu không có chiến thuật sắc bén hậu thuẫn."
+    },
+    "17": {
+      "name": "Kiêu hãnh tộc Orc",
+      "storyPages": [
+        "Nhiều bộ tộc Orc đã tái thiết binh lực tại quê hương của họ, vẫn hừng hực khát khao báo thù bầy quỷ dữ."
+      ],
+      "endStory": "Màn phô diễn sức mạnh trước đạo quân Orc quy củ này càng củng cố vị thế của ngài trong Vương quốc; có lẽ đã đến lúc hướng tới những mục tiêu lớn lao hơn."
+    },
+    "18": {
+      "name": "Tranh tài hoàng gia",
+      "storyPages": [
+        "Trước những bước tiến vượt bậc của mình, ngài quyết định thách đấu quân đội của Hoàng đế. Ngài sẽ phải đánh bại các ứng viên hiện tại trước khi được trao cơ hội đối đầu với Quân Đội Hoàng Gia."
+      ],
+      "endStory": "Đó quả thực là một trận chiến mãn nhãn, cả hai bên đều thể hiện bản lĩnh chiến thuật tuyệt vời. Những đối thủ vừa bại trận cúi đầu kính phục trước ngài và binh sĩ; ngài giờ đã sẵn sàng đối mặt với Quân Đội Hoàng Gia."
+    },
+    "19": {
+      "name": "Đế Chế",
+      "storyPages": [
+        "Hoàng đế vô cùng ấn tượng trước sức mạnh ngài thể hiện trong trận đấu vừa qua; ngài được ban đặc ân trực tiếp giao đấu với Quân Đội Hoàng Gia."
+      ],
+      "endStory": "Hoàng đế kinh ngạc trước chiến thắng của ngài; người vốn biết ngài có tố chất trở thành một đại tướng tài ba, nhưng chưa từng ngờ ngài lại có thể đấu trí và áp đảo quân đội của mình sớm đến vậy.\nDẫu sao, đó là một bất ngờ đầy vui mừng. Người lấy làm hãnh diện khi có những đồng minh hùng mạnh như thế và tin rằng cuộc chiến chống bầy Ác Quỷ vẫn chưa hề vô vọng.\n\nChiến thắng của ngài cuối cùng đã chứng minh nhận định của người là đúng: ngài và các chỉ huy khác đã rèn luyện gian khổ, Hoàng đế sẽ không đơn độc trong trận chiến sắp tới.\n\nNgài được phong làm Tổng Chỉ Huy tuyến phòng thủ chống lại các đợt tấn công tiếp theo của Ác Quỷ; vận mệnh muôn dân giờ nằm trong tay ngài!"
+    },
+    "20": {
+      "name": "Cuộc xâm lăng bắt đầu",
+      "storyPages": [
+        "Tiếng chuông tháp canh vang rền xé toạc màn đêm; dân làng choàng tỉnh giấc chạy tán loạn khắp các con hẻm, tìm nơi trú ẩn cho bản thân và gia đình. Một cậu bé vấp ngã, hoảng loạn và lạc mất người thân. Ngài nhẹ nhàng đỡ cậu bé đứng dậy rồi chỉ đường dẫn tới lâu đài.",
+        "Giữa cơn hỗn loạn, ngài và binh sĩ vẫn giữ vững bình tĩnh; tất cả đã chuẩn bị kỹ lưỡng cho ngày này, đã đến lúc kiểm chứng mọi công sức. Ngài nhìn đầy tự hào về đội quân của mình lần cuối rồi bước lên tháp quan sát trong khi họ tiến ra cổng làng."
+      ],
+      "endStory": "Đã lâu lắm rồi kể từ lần cuối ngài chạm trán lũ Chuột Quái, và phải thừa nhận rằng ngài chẳng hề nhớ cái mùi hôi thối của chúng chút nào."
+    },
+    "21": {
+      "name": "Mối đe dọa mới",
+      "storyPages": [
+        "Khi binh sĩ vừa tranh thủ nghỉ ngơi sau trận đánh, họ lập tức bị cắt ngang bởi những âm thanh ghê rợn, quái dị phát ra từ xác lũ Chuột Quái đã chết. Những bộ xương bắt đầu trồi lên từ thi thể kẻ thù; tiếng da thịt xé toạc và xương cốt răng rắc còn khiến người ta buồn nôn hơn cả mùi hôi thối.",
+        "Vào lúc quân ta kịp chỉnh đốn lại đội hình, trước mặt họ đã sừng sững cả một đạo quân sinh vật tà ác đội mồ sống dậy, sát cánh cùng những kẻ đã triệu hồi chúng."
+      ],
+      "endStory": "Ngài cử quân đi tuần tra xung quanh để bảo đảm đêm nay không còn bất ngờ nào nữa. Khi đã yên tâm, ngài quay về thị trấn để trấn an người dân."
+    },
+    "22": {
+      "name": "Phản bội",
+      "storyPages": [
+        "Dân làng tất bật đi lại trong thị trấn, cố gắng quên đi những sự kiện kinh hoàng đêm qua. Dẫu vậy, phần lớn mọi người vẫn giữ được bình tĩnh vì biết có quân đội của ngài đang bảo vệ nơi này.",
+        "Ngược lại, một số kẻ trở nên kích động lạ thường kể từ sau cuộc tập kích, như thể nó đã đánh thức một cơn điên loạn nào đó. Giữa buổi chiều nhộn nhịp, một tiếng nổ lớn làm rung chuyển cả ngôi làng. Phải nhanh chóng dập tắt hỗn loạn ngay thôi."
+      ],
+      "endStory": "Ngài kịp thời hạn chế thiệt hại cho thị trấn và tống giam những kẻ chủ mưu vụ bạo loạn — xem ra chúng thuộc một giáo phái thờ quỷ nào đó."
+    },
+    "23": {
+      "name": "Nội gián",
+      "storyPages": [
+        "Cuộc nổi dậy của Ác Quỷ còn chưa đủ rắc rối hay sao, giờ lại phải lo đối phó với kẻ phản trắc từ bên trong nữa, thật tuyệt vời.",
+        "Dưới ngục giam, ngay giữa lúc thẩm vấn, tất cả đám tù nhân vốn im lặng bỗng đồng loạt phá lên cười man dại. Chưa đầy vài giây sau, tiếng hét hoảng loạn vang dội khắp thị trấn: bầy Chuột Quái đã chọc thủng phòng tuyến tràn vào."
+      ],
+      "endStory": "Ngài kiểm soát lại khu vực và kéo cầu treo lên; không ai được phép ra vào cho tới khi ngài làm rõ ngọn ngành chuyện này."
+    },
+    "24": {
+      "name": "Cô lập",
+      "storyPages": [
+        "Đường phố ngổn ngang dân làng bị thương; nếu không có hành động quyết đoán kịp thời của ngài, thị trấn hẳn đã bị san phẳng chỉ trong vòng một giờ. Khi con hào đã cô lập thị trấn, ưu tiên hàng đầu là cứu chữa người bị thương. Từng người một đều được cẩn thận đưa về khu y tế.",
+        "Ngài giám sát công việc từ trên đỉnh tháp quan sát, vừa để mắt tới đường chân trời đề phòng đợt tấn công mới, vừa quan sát các con phố với hy vọng không còn tên tà giáo nào lẩn khuất ngoài kia.",
+        "Ngài giật mình ngoái đầu sang bên khi một mũi tên sượt qua má; nhìn xuống dưới, ngài thấy cả một đạo quân quái vật đầm lầy đang trồi lên từ làn nước dưới hào."
+      ],
+      "endStory": "Người dân trong thị trấn không thể chịu đựng thêm nữa; đã đến lúc chuyển sang thế chủ động tấn công."
+    },
+    "25": {
+      "name": "Đội quân Tử Linh",
+      "storyPages": [
+        "Sau một tuần bị cô lập, phần lớn lương thảo và vật tư không bị Chuột Quái phá hủy đều đã dùng để cứu chữa người bị thương; mọi chuyện cần phải sớm kết thúc.",
+        "Trong lúc những binh sĩ bị thương cuối cùng đang hồi phục, số còn lại dựng lên các công trình phòng thủ cơ bản đề phòng bị tập kích thêm lần nữa — đã đến lúc khởi động kế hoạch phản công. Trinh sát báo về có một toán nhỏ Xác Sống đang từ vùng núi tiến về hướng này. Ngài dẫn quân xuất kích đánh chặn chúng."
+      ],
+      "endStory": "Lực lượng Xác Sống đang ngày một lớn mạnh; nếu không sớm chặn đứng tất cả chuyện này, e rằng sẽ quá muộn."
+    },
+    "26": {
+      "name": "Cái chết bất ngờ",
+      "storyPages": [
+        "Càng tiến gần tới cội nguồn tà ác, thiên nhiên xung quanh càng trở nên vặn vẹo dị dạng, như thể thứ ma thuật ô uế của lũ quỷ đã đầu độc tận lõi đất đai. Khu rừng hùng vĩ từng phủ kín thung lũng giờ đây trông thật quỷ dị, những thân cây vặn xoắn như đang quằn quại trong đau đớn. Ngay cả muông thú trong rừng cũng đã bỏ trốn khỏi hang ổ.",
+        "Ngài cảm thấy bất an, cứ như hàng cây đang dõi theo từng bước chân mình. Ai mà biết được, với thứ tà thuật ghê tởm này biết đâu chúng đang nhìn thật; còn nếu không phải cây cối, thì những cặp mắt kia là của ai?"
+      ],
+      "endStory": "Vụ nổ thiêu rụi những hàng cây khô héo, bùng phát thành một trận cháy rừng kinh hoàng lan khắp cả thung lũng."
+    },
+    "27": {
+      "name": "Tà thuật dị giáo",
+      "storyPages": [
+        "Ngài lao ra ngoài, suýt soát thoát khỏi lò lửa khổng lồ, nhưng rồi lại đâm sầm thẳng vào một đạo quân Xác Sống đang tập kết sẵn như thể chúng đã chực chờ ngài từ lâu.",
+        "Đó là một cái bẫy!"
+      ],
+      "endStory": "Ngài phóng tầm mắt ra phía chân trời bên kia ngọn đồi: những đoàn Xác Sống mới trỗi dậy lảo đảo kéo tới dày đặc tận cuối tầm nhìn."
+    },
+    "28": {
+      "name": "Thử thách bất chính",
+      "storyPages": [
+        "Đạo quân Xác Sống dường như đang canh giữ thứ gì đó ở chính giữa một khe nứt lớn. Ngài chém gục từng đợt xác sống vô hồn; ban đầu chúng chẳng kháng cự được bao nhiêu, nhưng càng lúc chúng càng trở nên hung hãn và mạnh mẽ hơn.",
+        "Sau khi dọn sạch phần lớn binh đoàn Xác Sống, cuối cùng ngài cũng nhìn thấy đầu mối của mọi rắc rối. Ở trung tâm chiến địa là một con Ác Quỷ đang thi triển nghi thức mở một cánh cổng nào đó. Quân của ngài định xông thẳng tới cắt ngang nhưng bị các kỵ sĩ Xác Sống chặn lại."
+      ],
+      "endStory": "Ngài phải nhanh chóng hành động để ngăn chặn con quỷ; ngài có thể sẽ không sống sót nổi qua một đợt triệu hồi nữa đâu."
+    },
+    "29": {
+      "name": "Hồi Kết",
+      "storyPages": [
+        "Khi đòn kết liễu giáng xuống bầy kỵ sĩ tà ác, ngài nhận thấy giọng niệm chú của con quỷ đột ngột đổi khác; chỉ trong vài giây, mặt đất rung chuyển dữ dội và tiếng gầm rú vang vọng từ phương xa. Con quỷ đang gọi đại quân của hắn tới; ngài chỉ còn duy nhất một cơ hội để chấm dứt tất cả trước khi bị áp đảo hoàn toàn.",
+        "Lập tức binh sĩ của ngài chuyển sang đội hình xung kích và lao lên cắt đứt nghi thức triệu hồi.",
+        "Cánh cổng quả thực đã khép lại, nhưng đã quá muộn — thứ đang đứng trước mặt ngài giờ còn kinh khủng hơn cả một con quỷ thường."
+      ],
+      "endStory": "Một sự im lặng tuyệt đối bao trùm khắp chiến trường, đến cả một tiếng thở dốc từ binh sĩ của ngài cũng không có; tất cả đều sững sờ nhìn xuống những xác quỷ đang teo tóp lại thành một đống tro tàn.\n\nCơn ác mộng cuối cùng cũng đã chấm dứt.\n\nNgài vội vã quay lại, định hét lên gọi thuộc hạ khi chợt nhớ tới bầy Xác Sống đang kéo đến, nhưng chẳng thấy một bóng dáng nào — như thể chúng đã tan biến khỏi thế gian cùng với tiếng gọi không thể thốt thành lời của ngài.\n\nKhi những mảnh tàn tích cuối cùng của Ác Quỷ hóa thành hư vô, mặt trời lại ló dạng trên những ngọn đồi và cuối cùng, tiếng chim hót buổi sớm phá tan bầu không khí tĩnh lặng.\n\nVương quốc một lần nữa được bình yên, tất cả là nhờ công của ngài!"
+    },
+    "30": {
+      "name": "Thế giới mới đầy thử thách",
+      "storyPages": [
+        "Chào mừng đến với Tân Tulora! Nhiều năm đã trôi qua kể từ Cuộc Xâm Lăng của Ác Quỷ, vương quốc nay đã giành lại quyền làm chủ vận mệnh của mình.",
+        "Thế giới giờ đây phân cực rõ rệt hơn bao giờ hết; nhiều thế lực mới bắt đầu lộ diện và những hội kín cổ xưa cũng chiêu mộ thêm dòng máu mới, mang theo cả cơ hội lẫn hiểm họa."
+      ],
+      "endStory": "Ngài đã đánh tan ý đồ gây hấn của kẻ tấn công; có lẽ lần tới chúng sẽ phải suy nghĩ kỹ trước khi dám thử sức với ngài."
+    },
+    "31": {
+      "name": "Những đêm tăm tối nhất",
+      "storyPages": [
+        "Lũ quỷ tuy đã bị trục xuất, nhưng cánh cổng không gian vẫn để lại vết sẹo hằn sâu: sinh vật của màn đêm còn sót lại và những lời nguyền cổ xưa đã tìm được đường quay trở về thế giới của chúng ta. Từ lâu rồi màn đêm không còn an toàn với bất kỳ ai nữa."
+      ],
+      "endStory": "Những sinh vật bị nguyền rủa tháo chạy vào màn đêm; một ngày nào đó chúng sẽ quay lại, nhưng ít nhất lúc này dân chúng của ngài đã được an toàn."
+    },
+    "32": {
+      "name": "Nhiệm vụ mới",
+      "storyPages": [
+        "Tin đồn về một nhánh mới của Giáo Phái Baxian đã lan truyền khắp vương quốc suốt một thời gian; ban đầu ai cũng tưởng đó chỉ là chuyện tầm phào, nhưng các nguồn tin ngày càng đáng tin cậy hơn. Không muốn mạo hiểm để thảm họa lặp lại, Hoàng đế cử ngài cùng những tinh binh xuất sắc nhất đi điều tra thực hư.",
+        "Ngài tiến về phế tích Nataobeth; khi băng qua đầm lầy, ngài đụng độ những cư dân chẳng mấy hiếu khách nơi đây."
+      ],
+      "endStory": "Ngài nhanh chóng hạ gục lũ quái vật đầm lầy rồi gấp rút tiến về Nataobeth trước khi thêm nhiều kẻ địch kéo tới."
+    },
+    "33": {
+      "name": "Người chết không biết nói",
+      "storyPages": [
+        "Thành cổ lăng mộ Nataobeth hoàn toàn vắng lặng không một tiếng động hay ánh sáng; ngài cùng quân đội nhanh chóng trinh sát khắp thị trấn: không hề có dấu hiệu của sự sống.",
+        "Sau vài giờ quan sát, ngài chuẩn bị rút quân trở về, mừng thầm vì hóa ra chỉ là báo động giả. Ngay khi ngài xoay người bước ra lối thoát, những bóng người trùm mũ áo choàng đen lập tức chặn đường."
+      ],
+      "endStory": "Trước khi ngài kịp điều tra xem đám tà giáo đã qua mặt cuộc lục soát ban đầu bằng cách nào, ngài cảm nhận được một luồng khí tức siêu nhiên đầy áp bức."
+    },
+    "34": {
+      "name": "Thanh tẩy",
+      "storyPages": [
+        "Một luồng sáng chói lòa làm ngài lóa mắt; thứ duy nhất ngài lờ mờ nhận ra là một bóng hình có cánh đang từ từ hạ xuống trước mặt.",
+        "Một âm thanh chói buốt ép ngài quỵ xuống; sinh vật kia cất tiếng bằng thứ ngôn ngữ ngài không thể hiểu nổi, nhưng ngài vẫn gắng gượng nghe loáng thoáng được vài từ: \"tất cả... lỗi... loài người...\""
+      ],
+      "endStory": "Từ phía xa, ngài thấy thêm một đội Thiên Thần nữa đang bay tới. Khi ngài gồng mình chuẩn bị đón đòn, một nguồn sức mạnh phi thường bỗng đặt lên vai ngài."
+    },
+    "35": {
+      "name": "Âm mưu chồng chất",
+      "storyPages": [
+        "Ngài đứng trước một vị Tướng Thiên Thần hùng mạnh; ông ta báo tin về việc Oryth đang bí mật được tái thiết — đúng như điều Hoàng đế lo sợ nhất. Nó đang làm vẩn đục tâm trí các thiên thần dưới trướng ông, khiến họ hành động điên loạn. Không còn cách nào cứu vãn được họ nữa, họ đã hoàn toàn khuất phục trước sự tha hóa."
+      ],
+      "endStory": "Vị Tướng khẽ gật đầu đầy thương tiếc khi Thiên Thần bị tha hóa cuối cùng gục xuống. Đó là điều bắt buộc phải làm."
+    },
+    "36": {
+      "name": "Ẩn tình phía sau",
+      "storyPages": [
+        "Vị Tướng vén tấm màn sương huyền bí bao phủ thành phố, để lộ sự hiện diện đông đúc hơn rất nhiều so với những gì người ta từng tưởng. Bị động chạm khi lớp ngụy trang bị lật tẩy, cả một bầy cuồng tín lao thẳng vào cổ họng ngài."
+      ],
+      "endStory": "Đám đông kia dường như đang canh giữ phế tích nhà thờ; càng tiến lại gần, ngài càng nghe rõ những tiếng ầm ì phát ra từ sâu bên dưới."
+    },
+    "37": {
+      "name": "Ác quỷ trỗi dậy",
+      "storyPages": [
+        "Những tiếng ầm ì kết thúc bằng một vụ nổ kinh thiên động địa; lũ quỷ và đám tà giáo xông ra từ làn bụi mù dày đặc rồi ồ ạt tấn công ngài."
+      ],
+      "endStory": "Ác Quỷ! Nghi thức của giáo phái Baxian xem ra đã tiến xa hơn rất nhiều so với những gì ngài từng hình dung."
+    },
+    "38": {
+      "name": "Nghi thức",
+      "storyPages": [
+        "Cuối cùng cũng đặt chân tới căn phòng hành lễ, ngài bắt gặp lũ Ác Quỷ và các Thiên Thần Sa Ngã đang tiến hành một tà lễ; vừa trông thấy ngài, chúng chỉ khẽ nhếch mép cười: \"Ngươi đến muộn rồi\"."
+      ],
+      "endStory": "Ngay khi nhát chém giáng trúng con quỷ, Cự Thạch phát nổ, giải phóng nguồn năng lượng khổng lồ. Toàn bộ hầm mộ chìm trong một thứ ánh sáng đen đặc quánh.\n\nNgài khuỵu xuống; thứ ánh sáng ấy như rút cạn sinh lực khỏi cơ thể ngài. Khi ngài gục xuống nền đá, ngài không còn cảm thấy mình đơn độc trong căn phòng nữa — một luồng uy áp nặng nề bao trùm không gian xung quanh.\n\nSự vỡ nát của Cự Thạch đã phóng thích bốn thực thể tà ác không thể gọi tên xuống thế giới này."
+    },
+    "39": {
+      "name": "Bộ tộc của Rhigar",
+      "storyPages": [
+        "Ngài đứng giữa một khu định cư bỏ hoang sâu trong rừng; nhiều tuần đã trôi qua kể từ khi ngài đặt bước chân đầu tiên vào khu rừng vô danh bí ẩn này, và đây là dấu tích văn minh đầu tiên ngài bắt gặp.",
+        "Khi lục soát những túp lều tồi tàn để tìm manh mối hoạt động gần đây, ngài nhanh chóng nhận ra mình vừa bước chân vào vùng đất chết."
+      ],
+      "endStory": "Đội quân phục kích biến mất vào màn khói dày đặc nhanh chẳng kém gì lúc chúng xuất hiện."
+    },
+    "40": {
+      "name": "Đợt xâm lăng đầu tiên",
+      "storyPages": [
+        "Ngài nghe thấy tiếng gầm gừ của hàng nghìn sinh vật vọng lại từ xa; đạo quân của Zamaroth đang từng bước tiến vào cõi của chúng ta.",
+        "Ngài thận trọng tiến về phía phát ra tiếng động náo loạn: cuộc xâm lăng đã thực sự bắt đầu."
+      ],
+      "endStory": "Ngài tiêu diệt gọn toán quân tiên phong, nhưng còn chưa kịp thở dốc thì đã nhận ra chúng mới chỉ là đợt đầu tiên; trước mắt ngài giờ là cả một biển sinh vật địa ngục."
+    },
+    "41": {
+      "name": "Cuộc giải phóng",
+      "storyPages": [
+        "Suốt nhiều tháng trời ngài đã bao vây kinh đô của tộc Thằn Lằn, chờ đợi thời cơ thích hợp để tổng tấn công. Khi hoàng hôn buông xuống dãy núi, một tiếng nổ long trời làm rung chuyển tận nền móng doanh trại của ngài.",
+        "Ngài và binh sĩ lập tức vào vị trí chiến đấu — có chuyện gì đó đang xảy ra, có thứ gì đó đang kéo tới."
+      ],
+      "endStory": "Ngài gắng sức chống đỡ được biển quân Thằn Lằn hung hãn nhưng không thể chặn hết toàn bộ; phần đông chúng tràn vượt qua đội hình rồi biến mất vào đầm lầy."
+    },
+    "42": {
+      "name": "Sự điên rồ của Aodan",
+      "storyPages": [
+        "Ngài bước đi giữa những đống xác chết la liệt — nạn nhân từ thử thách của Aodan. Một làn gió ấm thoảng qua mặt, mùi máu tanh quyện với dầu máy khiến dạ dày ngài quặn thắt.",
+        "Chẳng mấy chốc sẽ tới lượt ngài; chẳng mấy chốc ngài sẽ phải chứng tỏ bản lĩnh trước đạo quân cơ khí không biết mệt mỏi, và phần thưởng treo đầu có thể sẽ thuộc về ngài."
+      ],
+      "endStory": "Ngài hiên ngang đứng trước gã thợ máy loài người, tay xách thủ cấp của cỗ máy lớn nhất do hắn chế tạo. Hắn ném cho ngài một túi vàng với nụ cười khoái trá tột độ — ngài đã cho hắn lý do để nâng mức cược lên cao hơn nữa."
+    },
+    "43": {
+      "name": "Hệ lụy vụ ám sát",
+      "storyPages": [
+        "Tiếng kêu khóc và kinh hãi vang vọng khắp cả thành phố. Đức Vua đã băng hà, bị bắn gục ngay giữa bài diễn văn. Đám đông hốt hoảng tản vào các con hẻm để tránh trở thành nạn nhân tiếp theo của tay xạ thủ vô hình.",
+        "Quân trinh sát phát hiện những kẻ du mục lang thang ở bìa rừng sâu dưới thung lũng; chẳng lẽ bọn chúng lại có liên quan đến chuyện này?"
+      ],
+      "endStory": "Đám người này tuyệt đối không phải dân du mục tầm thường! Ngài cùng binh sĩ truy đuổi sát nút nhưng cuối cùng vẫn để mất dấu chúng trong rừng rậm."
+    },
+    "44": {
+      "name": "Sự trỗi dậy của Kẻ Bất Tử",
+      "storyPages": [
+        "Một vũ hội ánh sáng ma quái nhuộm kín bầu trời đêm phía trên Phế Tích Nataobeth; kẻ khơi nguồn luồng ma thuật đang quỳ mọp trước một bóng đen huyền bí.",
+        "Vị quân vương đã ngã xuống của cố đô Nataobeth lừng lẫy một thời — Vua Yasur — chống mình đứng dậy trên thanh kiếm khi hắc ám ma pháp rót thẳng vào cơ thể. Khi nghi thức khép lại, chẳng còn chút nhân tính nào sót lại trong ánh mắt ông ta, chỉ còn lại bóng tối đặc quánh."
+      ],
+      "endStory": "Đội quân xác sống nhỏ vừa trỗi dậy gục ngã dưới chân ngài, nhưng gã chiêu hồn sư mới chỉ đang khởi động mà thôi; có lẽ đây là lúc khôn ngoan để rút lui trước khi gia nhập hàng ngũ của hắn... trong cõi chết."
+    },
+    "45": {
+      "name": "Đột kích Dyn'Tur",
+      "storyPages": [
+        "Một đợt sóng nhiệt khủng khiếp ập xuống vùng duyên hải Dyn'Tur; đường chân trời rung rinh dưới nắng gắt ban trưa, đến cả những dãy đá cũng trông như ngọn lửa nhảy múa đang từ từ bò về phía thành phố.",
+        "Ngài đăm đăm nhìn những bóng hình chuyển động đầy mê hoặc ấy cho tới khi chúng dần hiện rõ nét — có điều gì đó rất bất ổn. Tiếng chuông báo động vang lên kéo ngài bừng tỉnh: binh đoàn hỏa pháp sư của Azarathius đã áp sát ngay cổng thành."
+      ],
+      "endStory": "Cả thành phố chấn động trước uy lực kinh hoàng từ phép thuật của Azarathius; hội đồng buộc phải tung quân đánh lạc hướng để câu giờ hoàn tất kết giới bảo vệ."
+    },
+    "46": {
+      "name": "Đáp trả của Hải Vương",
+      "storyPages": [
+        "Làn sóng nhiệt ma thuật của Azarathius đã đánh lừa lũ man tộc biển cả; hắn đã khéo léo đưa quân đội của ngài cùng các hỏa pháp sư tiếp cận ngay trước ngưỡng cửa thành trì chúng. Thành phố cổ xưa đang chìm trong đổ nát, nhưng vẫn chưa sụp đổ hoàn toàn.",
+        "Cổng thành bật mở tung ra cả một biển chiến binh; ngài phải ngăn không cho chúng chạm tới Azarathius — phép thuật phải được hoàn tất, thành phố này phải bị hủy diệt."
+      ],
+      "endStory": "Ngài đã chặn đứng thành công đợt phản công và giúp Azarathius hoàn thành câu chú. Hắn phóng một quả cầu lửa khổng lồ thẳng vào thành phố; ngay khoảnh khắc va chạm, mọi thứ chìm ngập trong luồng sáng chói lòa — dường như toàn bộ Dyn'Tur đã bị xóa sổ thành tro bụi."
+    },
+    "47": {
+      "name": "Phòng tuyến Oryth",
+      "storyPages": [
+        "Đã nhiều tuần trôi qua kể từ khi Oryth tái hoạt động; ngài luôn cố gắng kìm hãm quân xâm lược và phần lớn thời gian đã làm rất tốt, nhưng binh lực của ngài đang kiệt quệ dần.",
+        "Viện binh chắc hẳn sắp tới nơi rồi, nay mai thôi. Hy vọng bừng sáng trong tim ngài khi nghe tiếng vó ngựa vang vọng từ xa — cho tới khi ngài nhận ra âm thanh ấy vọng ra từ chính cánh cổng không gian."
+      ],
+      "endStory": "Cự Thạch đã bắt đầu triệu hồi những sinh vật hùng mạnh hơn nhiều; việc ngài bị tràn ngập chỉ còn là vấn đề thời gian — có lẽ lúc này cầu nguyện là việc khôn ngoan nhất."
+    },
+    "48": {
+      "name": "Trận chiến cuối cùng tại Oryth",
+      "storyPages": [
+        "Zamaroth sừng sững bên Cự Thạch khổng lồ khi lũ tiểu quỷ và ác quỷ tràn ngập cõi nhân gian. Đêm tối đặc quánh như mực, tựa hồ cánh cổng đã nuốt chửng mọi ánh sáng từ mặt trăng và tinh tú.",
+        "Đạo quân Thiên Thần do Tổng Tư Lệnh Imra'Ilh dẫn đầu đã xông pha mở sẵn một con đường cho ngài tiến thẳng tới Zamaroth. Thời khắc quyết định đã điểm, ngài phải chấm dứt tất cả ngay tại đây. Tương lai nhân loại đang đặt trọn trên đôi vai ngài."
+      ],
+      "endStory": "Zamaroth loạng choạng sau đòn đánh của ngài, tạo cơ hội cho ngài lao tới tấn công Cự Thạch. Khi ngài dốc toàn lực lao về phía khối đá, siết chặt vũ khí trong tay, tâm trí ngài tràn ngập ký ức về cái giá mà cuộc chiến này đã bắt dân tộc ngài phải trả, cùng viễn cảnh kinh hoàng chờ đợi họ nếu ngài thất bại.\nĐúng như dự liệu, Zamaroth không bị choáng quá lâu; hắn chém rụng đầu vài binh sĩ của ngài, điên cuồng vì ý nghĩ bị một kẻ phàm trần đánh úp, cho tới khi hắn sực nhận ra mình đã mất cảnh giác quá lâu và điều đó đã giúp ngài làm được gì..\nVới sức mạnh kinh hồn, hắn ném thẳng thanh đại kiếm khổng lồ về phía ngài — tuyệt đối không thể để ngài chạm tới thánh tích.\nĐược tiếp sức bởi niềm hy vọng của muôn dân, ngài khéo léo né tránh lưỡi kiếm đang lao tới rồi đâm ngập vũ khí của mình vào tận lõi khối Cự Thạch tà ác. Những vết rạn nhỏ bắt đầu xuất hiện quanh mũi kiếm, rồi lan tỏa khắp toàn bộ tượng đài gần như với tốc độ ánh sáng.\nLớp vỏ của Oryth nổ tung, để lộ một vết nứt xuyên thủng thực tại, lập tức hút ngược toàn bộ những sinh vật từng được triệu hồi — như thể điểm neo giữ chúng lại thế giới này đã hoàn toàn sụp đổ.\nNgài ngước mắt nhìn lên bầu trời tiễn biệt những đồng minh Thiên Thần; vận mệnh của ngài đã hoàn thành, Tuloran, một bình minh mới đang mở ra trước mắt ngài."
+    }
+  }
+}
