@@ -4,7 +4,7 @@ export const UI_VI_CRAFT_FLAG: Record<string, string> = {
   'craft.tierNone': 'Chưa đủ (<100)',
   'craft.tierCommon': 'Thường (100+)',
   'craft.tierUncommon': 'Hiếm (1,000+)',
-  'craft.tierRare': 'Quý (6,500+)',
+  'craft.tierRare': 'Sử Thi (6,500+)',
   'craft.tierLegendary': 'Huyền Thoại (9,850+)',
   'craft.consumeBtn': 'HIẾN TẾ',
   'craft.craftBtn': 'RÈN: {tier}',

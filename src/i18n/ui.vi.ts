@@ -177,7 +177,7 @@ const UI_VI_CORE: Record<string, string> = {
 
   'rarity.common': 'Thường',
   'rarity.uncommon': 'Hiếm',
-  'rarity.rare': 'Quý',
+  'rarity.rare': 'Sử Thi',
   'rarity.epic': 'Sử Thi',
   'rarity.legendary': 'Huyền Thoại',
 

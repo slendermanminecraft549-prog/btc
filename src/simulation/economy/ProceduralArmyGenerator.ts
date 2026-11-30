@@ -130,7 +130,8 @@ function placeArmyGrid(
     return false;
   };
 
-  for (let pass = 0; pass < 36; pass += 1) {
+  const maxPasses = pointBudget > 1000 ? 110 : 36;
+  for (let pass = 0; pass < maxPasses; pass += 1) {
     const sq = activeSquads[pass % activeSquads.length];
     const uIdx = pass % units.length;
     const cols = roles[uIdx] === 'front' ? [2, 1, 0] : [0, 1, 2];
@@ -176,12 +177,16 @@ export function generateProceduralSurvivalArmy(
 
 export function generateProceduralOpponent(
   targetRank: number,
-  pointCap: 500 | 1000,
+  pointCap: number,
   rng: () => number = Math.random,
+  exactBudget = false,
 ): OpponentArmySpec {
   const rank = Math.max(1, Math.min(20, Math.round(targetRank)));
-  const activeSquads = pointCap === 500 ? [2, 3] : [0, 1, 2, 3, 4];
-  const budget = Math.min(pointCap, Math.max(220, Math.round(pointCap * (0.45 + rank * 0.03))));
+  const activeSquads = pointCap <= 500 ? [2, 3] : [0, 1, 2, 3, 4];
+  const minBudget = Math.min(pointCap, 220);
+  const budget = exactBudget
+    ? pointCap
+    : Math.min(pointCap, Math.max(minBudget, Math.round(pointCap * (0.45 + rank * 0.03))));
   const core = createTemplateCore(rank, activeSquads, budget, rng);
 
   const squads: ArmyPreset['squads'] = [[], [], [], [], []];

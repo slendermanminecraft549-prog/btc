@@ -88,8 +88,8 @@ export const UI_VI_TUTORIALS_REWARDS: Record<string, string> = {
 
   'rarity.all': 'Tất cả',
   'rarity.common': 'Thường',
-  'rarity.uncommon': 'Ít gặp',
-  'rarity.rare': 'Hiếm',
+  'rarity.uncommon': 'Hiếm',
+  'rarity.rare': 'Sử Thi',
   'rarity.legendary': 'H.Thoại',
   'filter.searchBtn': 'Tìm',
   'filter.searchClear': '✕ Xóa',

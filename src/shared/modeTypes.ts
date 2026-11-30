@@ -1,8 +1,9 @@
-import type { ArmyPreset, BattlefieldTheme, SquadUnitEntry } from './types';
+import type { BoosterPackDef } from '../data/boosters.data';
+import type { ArmyPreset, BattlefieldTheme, SquadUnitEntry, StageRewardItem } from './types';
 import type { PlayerFlagConfig } from './flagTypes';
 
-export type ArenaPanelId = 'menu' | 'classic500' | 'classic1000' | 'tournament' | 'coop_survival';
-export type ArenaBattleKind = 'pvp500' | 'pvp1000' | 'tournament' | 'friend' | 'string' | 'coop_survival';
+export type ArenaPanelId = 'menu' | 'classic500' | 'classic1000' | 'tournament' | 'coop_survival' | 'tower';
+export type ArenaBattleKind = 'pvp500' | 'pvp1000' | 'tournament' | 'friend' | 'string' | 'coop_survival' | 'tower';
 export type CoopRowPosition = 'front' | 'back';
 
 export interface PvpRankTierDef {
@@ -50,7 +51,7 @@ export interface OpponentArmySpec {
   ownerName: string;
   rank: number; // 1..20
   rankCount: number; // -10..+10
-  pointCap: 500 | 1000;
+  pointCap: number;
   totalPoints: number;
   wins: number;
   losses: number;
@@ -58,7 +59,7 @@ export interface OpponentArmySpec {
   flag: PlayerFlagConfig;
   preset: ArmyPreset;
   units: SquadUnitEntry[];
-  source: 'sample' | 'procedural' | 'friend' | 'string' | 'tournament';
+  source: 'sample' | 'procedural' | 'friend' | 'string' | 'tournament' | 'tower';
 }
 
 export interface TournamentSlotState {
@@ -94,6 +95,7 @@ export interface ArenaBattleConfig {
   playerArmyIndex: number;
   opponent?: OpponentArmySpec;
   tournamentStage?: number;
+  towerFloor?: number;
   friendId?: string;
   coopFriendId?: string;
   coopRow?: CoopRowPosition;
@@ -108,6 +110,14 @@ export interface TournamentAwardSummary {
   bonusGold: number;
 }
 
+export interface TowerRewardSummary {
+  clearedFloor: number;
+  floorPoints: number;
+  packValue: number;
+  pack: BoosterPackDef;
+  items: StageRewardItem[];
+}
+
 export interface ArenaBattleOutcomeResult {
   kind: ArenaBattleKind;
   outcome: 'victory' | 'defeat' | 'draw';
@@ -116,6 +126,7 @@ export interface ArenaBattleOutcomeResult {
   honorGained: number;
   commanderPromotedTo: number | null;
   tournamentAward: TournamentAwardSummary | null;
+  towerReward?: TowerRewardSummary | null;
   unlockedFlagIds: number[];
 }
 

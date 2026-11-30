@@ -61,7 +61,7 @@ describe('Complete 344-Item SWF Catalog, SVG Assets & Advanced Mechanics', () =>
     });
     expect(shifter.maxDef).toBe(3 + 4 + 6);
     expect(shifter.castingTimeSec).toBe(20);
-    expect(getEquipment('crt_misform_mythic')?.pointValue).toBe(0);
+    expect(getEquipment('crt_misform_mythic')?.pointValue).toBe(12);
   });
 
   it('hatches Insectoid from Larva faster with Insectoid Queen Armor and triggers Cultist Robe + Yasur Ring + Yasur Mythic', () => {

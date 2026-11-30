@@ -67,9 +67,9 @@ export function createItemTile(
         ? 0xffe478
         : params.item
           ? (params.item.isMythic ? 0xffe84d : RARITY_BORDER[params.item.rarity])
-          : 0x6b5a45;
-    const bgFill = params.locked ? 0x3a2424 : params.selected ? 0xfff3c4 : 0xffffff;
-    bgRect = scene.add.rectangle(0, 0, size, size, bgFill, 0.98);
+          : 0x5c626e;
+    const defaultBgFill = params.locked ? 0x3a2424 : params.selected ? 0xfff3c4 : params.item ? 0xffffff : 0x3c4048;
+    bgRect = scene.add.rectangle(0, 0, size, size, defaultBgFill, 0.98);
     const frameKey = rarityFrameKey(resolveItemFrameTier(params.item));
     if (scene.textures.exists(frameKey)) {
       const frameImg = scene.add
@@ -130,28 +130,17 @@ export function createItemTile(
         c.add([badgeBg, badgeTxt]);
       }
     }
-  } else if (params.emptyLabel) {
-    const lbl = scene.add
-      .text(0, 0, params.emptyLabel, {
-        fontFamily: UI_FONT,
-        fontSize: '9px',
-        fontStyle: 'bold',
-        color: '#3a2c1e',
-        align: 'center',
-      })
-      .setOrigin(0.5);
-    c.add(lbl);
   }
 
   if (params.onClick) {
     c.setSize(size, size);
     c.setInteractive({ useHandCursor: true });
     c.on('pointerover', () => {
-      if (bgRect) bgRect.setFillStyle(0xfff7dc, 1);
+      if (bgRect) bgRect.setFillStyle(params.item ? 0xfff7dc : 0x4b505a, 1);
       if (slotImg && !params.selected) slotImg.setTint(0xfff4d0);
     });
     c.on('pointerout', () => {
-      if (bgRect) bgRect.setFillStyle(params.selected ? 0xfff3c4 : 0xffffff, 0.98);
+      if (bgRect) bgRect.setFillStyle(params.selected ? 0xfff3c4 : params.item ? 0xffffff : 0x3c4048, 0.98);
       if (slotImg) {
         if (params.selected) slotImg.setTint(0xffe89e);
         else slotImg.clearTint();

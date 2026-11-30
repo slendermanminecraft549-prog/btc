@@ -17,6 +17,7 @@ const MODE_CARDS: readonly ModeCardDef[] = [
   { id: 'classic500', titleKey: 'arena.modeClassic500', descKey: 'arena.modeClassic500Desc', bg: 0x1d2533, border: 0x6f8ec2 },
   { id: 'classic1000', titleKey: 'arena.modeClassic1000', descKey: 'arena.modeClassic1000Desc', bg: 0x2b2119, border: 0xc99c4d },
   { id: 'tournament', titleKey: 'arena.modeTournament', descKey: 'arena.modeTournamentDesc', bg: 0x2e1f19, border: 0xd98743 },
+  { id: 'tower', titleKey: 'arena.modeTower', descKey: 'arena.modeTowerDesc', bg: 0x2d1a26, border: 0xd46a8c },
   { id: 'coop_survival', titleKey: 'arena.modeCoop', descKey: 'arena.modeCoopDesc', bg: 0x192b21, border: 0x56a875 },
   { id: 'string', titleKey: 'arena.modeString', descKey: 'arena.modeStringDesc', bg: 0x241d2e, border: 0x9979c7 },
 ];
@@ -52,23 +53,23 @@ export function renderBattleModeMenuPanel(
   );
 
   MODE_CARDS.forEach((card, idx) => {
-    const cy = 190 + idx * 78;
-    const panel = drawPanel(scene, cx, cy, 464, 68, {
+    const cy = 180 + idx * 65;
+    const panel = drawPanel(scene, cx, cy, 464, 58, {
       fill: card.bg,
       border: card.border,
       radius: 8,
     });
-    const title = scene.add.text(cx - 216, cy - 17, t(card.titleKey), {
+    const title = scene.add.text(cx - 216, cy - 15, t(card.titleKey), {
       fontFamily: UI_FONT,
-      fontSize: '13.5px',
+      fontSize: '12.5px',
       fontStyle: 'bold',
       color: UI_THEME.goldText,
     });
     fitTextToWidth(title, 336);
 
-    const desc = scene.add.text(cx - 216, cy + 4, t(card.descKey), {
+    const desc = scene.add.text(cx - 216, cy + 3, t(card.descKey), {
       fontFamily: UI_FONT,
-      fontSize: '10.5px',
+      fontSize: '10px',
       color: UI_THEME.textPrimary,
       wordWrap: { width: 336 },
       maxLines: 2,
@@ -77,12 +78,12 @@ export function renderBattleModeMenuPanel(
       if (card.id === 'string') callbacks.onOpenString();
       else callbacks.onSelectPanel(card.id);
     };
-    const enterBtn = createMedievalButton(scene, cx + 178, cy, 76, 36, '▶', trigger, {
+    const enterBtn = createMedievalButton(scene, cx + 178, cy, 72, 34, '▶', trigger, {
       variant: 'primary',
-      fontSize: '14px',
+      fontSize: '13px',
     });
 
-    const hit = scene.add.rectangle(cx - 40, cy, 380, 66, 0xffffff, 0.001).setInteractive({ useHandCursor: true });
+    const hit = scene.add.rectangle(cx - 40, cy, 380, 56, 0xffffff, 0.001).setInteractive({ useHandCursor: true });
     hit.on('pointerup', trigger);
     container.add([panel, hit, title, desc, enterBtn.container]);
   });

@@ -15,11 +15,16 @@ import {
   applyTournamentOutcome,
   ensureTournamentState,
 } from './TournamentManager';
+import {
+  applyTowerBattleOutcome,
+  ensureTowerState,
+} from './TowerManager';
 
 export function ensureArenaState(save: CampaignSaveV2): CampaignSaveV2 {
   ensureSaveRankingState(save);
   ensureTournamentState(save);
   ensureFriendsState(save);
+  ensureTowerState(save);
   return save;
 }
 
@@ -109,6 +114,24 @@ export function applyArenaBattleOutcome(
       honorGained: honorRes.honorGained,
       commanderPromotedTo: honorRes.commanderPromotedTo,
       tournamentAward: null,
+      unlockedFlagIds,
+    };
+  }
+
+  if (config.kind === 'tower') {
+    const floor = Math.max(1, Math.floor(config.towerFloor ?? 1));
+    const floorPoints = Math.max(1, Math.round(config.opponent?.totalPoints || config.opponent?.pointCap || 100));
+    const res = applyTowerBattleOutcome(save, floor, floorPoints, outcome, rng);
+    const unlockedFlagIds = syncArenaFlagUnlocks(save);
+    return {
+      kind: 'tower',
+      outcome,
+      goldEarned: res.goldEarned,
+      rankChange: null,
+      honorGained: res.honorGained,
+      commanderPromotedTo: res.commanderPromotedTo,
+      tournamentAward: null,
+      towerReward: res.towerReward,
       unlockedFlagIds,
     };
   }

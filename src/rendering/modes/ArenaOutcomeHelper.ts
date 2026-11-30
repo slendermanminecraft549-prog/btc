@@ -15,6 +15,7 @@ import type { CampaignManager } from '../../simulation/economy/CampaignManager';
 import { SaveManager } from '../../simulation/economy/SaveManager';
 import { buildSurvivalCoopDeployPlan } from '../../simulation/squads/SurvivalCoopHelper';
 import { createMedievalButton, drawParchmentPanel } from '../MedievalUi';
+import { renderBoosterRewardModal, type BoosterModalState } from '../BoosterRewardModal';
 import { UI_FONT } from '../SwfAssetCatalog';
 import { computePhysicalViewport } from '../ViewportManager';
 import { openRankChangeOverlay } from './RankChangeOverlay';
@@ -27,7 +28,12 @@ export function buildArenaStageMeta(config: ArenaBattleConfig): ActStageDef {
   const opp = config.opponent;
   return {
     ...base,
-    code: config.kind === 'tournament' ? `T${config.tournamentStage ?? 1}` : 'PVP',
+    code:
+      config.kind === 'tournament'
+        ? `T${config.tournamentStage ?? 1}`
+        : config.kind === 'tower'
+          ? `F${config.towerFloor ?? 1}`
+          : 'PVP',
     name: opp ? `${opp.ownerName} — ${opp.name}` : t('title.arena'),
   };
 }
@@ -132,6 +138,14 @@ export function showArenaOutcomeModal(
       if (result.tournamentAward.awardedSkull === 'gold') lines.push(t('tour.skullAnimGold'));
       else if (result.tournamentAward.awardedSkull === 'silver') lines.push(t('tour.skullAnimSilver'));
     }
+    if (result.towerReward) {
+      const totalItems = result.towerReward.items.reduce((sum, it) => sum + it.qty, 0);
+      lines.push(t('outcome.towerLine', {
+        floor: result.towerReward.clearedFloor,
+        packVal: result.towerReward.packValue.toLocaleString(),
+        items: totalItems,
+      }));
+    }
     if (result.commanderPromotedTo) {
       const cmdDef = getCommanderRankById(result.commanderPromotedTo);
       lines.push(t('outcome.cmdPromo', { name: t(cmdDef.key) }));
@@ -148,16 +162,57 @@ export function showArenaOutcomeModal(
       wordWrap: { width: 430 },
     }).setOrigin(0.5).setDepth(792);
 
-    createMedievalButton(
-      scene,
-      400,
-      382,
-      200,
-      36,
-      t('outcome.arenaBack'),
-      () => scene.scene.start('BattleSelectionScene', { panel: config.returnPanel }),
-      { bg: 0x326e38, hover: 0x45944d, fontSize: '13px' },
-    ).container.setDepth(792);
+    if (result.towerReward) {
+      const rw = result.towerReward;
+      const openPackModal = (state: BoosterModalState) => {
+        const modal = renderBoosterRewardModal(scene, {
+          state,
+          playerGold: campaign.getSave().gold,
+          onSelect: (idx) => {
+            modal.destroy(true);
+            openPackModal({ ...state, selectedIdx: idx });
+          },
+          onPage: (nextPage) => {
+            modal.destroy(true);
+            openPackModal({ ...state, page: nextPage });
+          },
+          onClose: () => modal.destroy(true),
+        }).setDepth(850);
+      };
+
+      createMedievalButton(
+        scene,
+        295,
+        382,
+        196,
+        36,
+        t('outcome.towerOpenPack'),
+        () => openPackModal({ pack: rw.pack, items: rw.items, page: 0, selectedIdx: 0 }),
+        { bg: 0x7a2f4b, hover: 0xa13e63, fontSize: '12px' },
+      ).container.setDepth(792);
+
+      createMedievalButton(
+        scene,
+        505,
+        382,
+        180,
+        36,
+        t('outcome.arenaBack'),
+        () => scene.scene.start('BattleSelectionScene', { panel: config.returnPanel }),
+        { bg: 0x326e38, hover: 0x45944d, fontSize: '13px' },
+      ).container.setDepth(792);
+    } else {
+      createMedievalButton(
+        scene,
+        400,
+        382,
+        200,
+        36,
+        t('outcome.arenaBack'),
+        () => scene.scene.start('BattleSelectionScene', { panel: config.returnPanel }),
+        { bg: 0x326e38, hover: 0x45944d, fontSize: '13px' },
+      ).container.setDepth(792);
+    }
   };
 
   if (result.rankChange && (result.rankChange.promoted || result.rankChange.demoted)) {

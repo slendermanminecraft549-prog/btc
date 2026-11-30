@@ -234,6 +234,7 @@ export interface CampaignSaveV2 {
   tournament?: TournamentState;
   friends?: FriendEntry[];
   bestCoopSurvivalWave?: number;
+  towerHighestFloor?: number;
   shownTutorials?: TutorialId[];
   dailyReward?: DailyRewardState;
   cheatUnlimitedGold?: boolean;

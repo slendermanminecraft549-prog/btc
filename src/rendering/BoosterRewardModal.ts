@@ -25,7 +25,7 @@ export function renderBoosterRewardModal(
     playerGold: number;
     onSelect: (idx: number) => void;
     onPage: (nextPage: number) => void;
-    onBuyAgain: (pack: BoosterPackDef) => void;
+    onBuyAgain?: (pack: BoosterPackDef) => void;
     onClose: () => void;
   },
 ): Phaser.GameObjects.Container {
@@ -168,28 +168,37 @@ export function renderBoosterRewardModal(
     modal.add([infoHdr, infoDesc]);
   }
 
-  const canBuyAgain = playerGold >= state.pack.cost;
-  const againBtn = createMedievalButton(
-    scene,
-    305,
-    508,
-    190,
-    38,
-    t('shop.buyAgain', { cost: state.pack.cost.toLocaleString() }),
-    () => onBuyAgain(state.pack),
-    {
-      bg: 0x784a1c,
-      hover: 0x9e6226,
-      fontSize: '12px',
-      disabled: !canBuyAgain,
-    },
-  );
-  const okBtn = createMedievalButton(scene, 515, 508, 140, 38, t('shop.confirmBtn'), onClose, {
-    bg: 0x2d5e37,
-    hover: 0x3b7a48,
-    fontSize: '13px',
-  });
-  modal.add([againBtn.container, okBtn.container]);
+  if (onBuyAgain) {
+    const canBuyAgain = playerGold >= state.pack.cost;
+    const againBtn = createMedievalButton(
+      scene,
+      305,
+      508,
+      190,
+      38,
+      t('shop.buyAgain', { cost: state.pack.cost.toLocaleString() }),
+      () => onBuyAgain(state.pack),
+      {
+        bg: 0x784a1c,
+        hover: 0x9e6226,
+        fontSize: '12px',
+        disabled: !canBuyAgain,
+      },
+    );
+    const okBtn = createMedievalButton(scene, 515, 508, 140, 38, t('shop.confirmBtn'), onClose, {
+      bg: 0x2d5e37,
+      hover: 0x3b7a48,
+      fontSize: '13px',
+    });
+    modal.add([againBtn.container, okBtn.container]);
+  } else {
+    const okBtn = createMedievalButton(scene, 400, 508, 160, 38, t('shop.confirmBtn'), onClose, {
+      bg: 0x2d5e37,
+      hover: 0x3b7a48,
+      fontSize: '13px',
+    });
+    modal.add(okBtn.container);
+  }
 
   return modal;
 }

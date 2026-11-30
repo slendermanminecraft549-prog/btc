@@ -24,11 +24,12 @@ export function openRankedMatchModal(
     playerArmyIndex: number;
     opponent: OpponentArmySpec;
     tournamentStage?: number;
+    towerFloor?: number;
     searchDelayMs?: number;
     onFight: () => void;
   },
 ): void {
-  const { save, kind, playerArmyIndex, opponent, tournamentStage, onFight } = params;
+  const { save, kind, playerArmyIndex, opponent, tournamentStage, towerFloor, onFight } = params;
   const overlay = createModalOverlay(scene, 820, 0.78);
   const playerTier = getPvpRankTier(getArmyPvpStats(save, playerArmyIndex).rank);
   const delayMs = params.searchDelayMs ?? 0;
@@ -75,11 +76,13 @@ export function openRankedMatchModal(
     const headerKey =
       kind === 'tournament'
         ? t('match.tourTitle', { stage: tournamentStage ?? 1 })
-        : kind === 'friend'
-          ? t('match.friendTitle')
-          : kind === 'string'
-            ? t('match.stringTitle')
-            : t('match.title');
+        : kind === 'tower'
+          ? t('match.towerTitle', { floor: towerFloor ?? 1 })
+          : kind === 'friend'
+            ? t('match.friendTitle')
+            : kind === 'string'
+              ? t('match.stringTitle')
+              : t('match.title');
 
     overlay.add(
       scene.add
@@ -136,18 +139,24 @@ export function openRankedMatchModal(
       drawRankScoreMeter(scene, 568, 344, 206, 16, opponent.rankCount, false),
     ]);
 
+    const towerPts = Math.max(1, Math.round(opponent.totalPoints || opponent.pointCap || 100));
+    const isTowerReplay = kind === 'tower' && (towerFloor ?? 1) <= (save.towerHighestFloor ?? 0);
     const stakesStr =
       kind === 'tournament'
         ? t('match.stakeTour', {
             stage: tournamentStage ?? 1,
             gold: computeTournamentStageGold(save.tournament?.silverSkulls ?? 0, save.tournament?.goldSkulls ?? 0),
           })
-        : kind === 'friend' || kind === 'string'
-          ? t('match.stakeCasual', { win: computeFriendBattleGold('victory'), lose: computeFriendBattleGold('defeat') })
-          : t('match.stakePvp', {
-              win: computeRankedMatchGoldReward(pStats.rank, 'victory'),
-              lose: computeRankedMatchGoldReward(pStats.rank, 'defeat'),
-            });
+        : kind === 'tower'
+          ? isTowerReplay
+            ? t('match.stakeTowerReplay')
+            : t('match.stakeTower', { gold: towerPts.toLocaleString(), packVal: (towerPts * 10).toLocaleString() })
+          : kind === 'friend' || kind === 'string'
+            ? t('match.stakeCasual', { win: computeFriendBattleGold('victory'), lose: computeFriendBattleGold('defeat') })
+            : t('match.stakePvp', {
+                win: computeRankedMatchGoldReward(pStats.rank, 'victory'),
+                lose: computeRankedMatchGoldReward(pStats.rank, 'defeat'),
+              });
 
     overlay.add(
       scene.add.text(400, 398, stakesStr, { fontFamily: UI_FONT, fontSize: '11px', color: '#ffe082' }).setOrigin(0.5),

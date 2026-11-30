@@ -16,6 +16,7 @@ import {
   type CoopUiState,
 } from '../rendering/modes/SurvivalCoopPanelView';
 import { renderTournamentPanel } from '../rendering/modes/TournamentPanelView';
+import { renderTowerPanel } from '../rendering/modes/TowerPanelView';
 import { renderTopMenuBar } from '../rendering/TopMenuBar';
 import { showTutorialIfNeeded } from '../rendering/TutorialModal';
 import { drawFullBleedBackground } from '../rendering/ViewportManager';
@@ -26,6 +27,7 @@ import type {
   OpponentArmySpec,
 } from '../shared/types';
 import type { CampaignManager } from '../simulation/economy/CampaignManager';
+import { SaveManager } from '../simulation/economy/SaveManager';
 
 interface BattleSelectionInitData {
   panel?: ArenaPanelId;
@@ -35,6 +37,7 @@ export class BattleSelectionScene extends Phaser.Scene {
   private campaign!: CampaignManager;
   private activePanel: ArenaPanelId = 'menu';
   private selectedArmy1000 = 0;
+  private towerPage = 0;
   private friendScroll = 0;
   private coopState: CoopUiState = {
     friendIndex: 0,
@@ -64,6 +67,13 @@ export class BattleSelectionScene extends Phaser.Scene {
     showTutorialIfNeeded(this, this.campaign, 'TUTORIAL_MULTIPLAYER');
   }
 
+  private selectArmy1000(idx: number): void {
+    this.selectedArmy1000 = idx;
+    this.campaign.selectArmyPreset(idx);
+    SaveManager.save(this.campaign);
+    this.refresh();
+  }
+
   private launchArenaBattle(config: ArenaBattleConfig): void {
     this.scene.start('BattleFieldScene', {
       mode: config.kind === 'coop_survival' ? 'survival' : 'arena',
@@ -77,7 +87,7 @@ export class BattleSelectionScene extends Phaser.Scene {
     kind: ArenaBattleKind,
     playerArmyIndex: number,
     opponent: OpponentArmySpec,
-    opts?: { tournamentStage?: number; friendId?: string; returnPanel?: ArenaPanelId; searchDelayMs?: number },
+    opts?: { tournamentStage?: number; towerFloor?: number; friendId?: string; returnPanel?: ArenaPanelId; searchDelayMs?: number },
   ): void {
     openRankedMatchModal(this, {
       save: this.campaign.getSave(),
@@ -85,6 +95,7 @@ export class BattleSelectionScene extends Phaser.Scene {
       playerArmyIndex,
       opponent,
       tournamentStage: opts?.tournamentStage,
+      towerFloor: opts?.towerFloor,
       searchDelayMs: opts?.searchDelayMs ?? 0,
       onFight: () => {
         this.launchArenaBattle({
@@ -93,6 +104,7 @@ export class BattleSelectionScene extends Phaser.Scene {
           playerArmyIndex,
           opponent,
           tournamentStage: opts?.tournamentStage,
+          towerFloor: opts?.towerFloor,
           friendId: opts?.friendId,
         });
       },
@@ -120,10 +132,7 @@ export class BattleSelectionScene extends Phaser.Scene {
         this.activePanel,
         this.selectedArmy1000,
         {
-          onSelectArmy: (idx) => {
-            this.selectedArmy1000 = idx;
-            this.refresh();
-          },
+          onSelectArmy: (idx) => this.selectArmy1000(idx),
           onBack: () => {
             this.activePanel = 'menu';
             this.refresh();
@@ -135,10 +144,7 @@ export class BattleSelectionScene extends Phaser.Scene {
       );
     } else if (this.activePanel === 'tournament') {
       renderTournamentPanel(this, this.contentContainer, this.campaign, this.selectedArmy1000, {
-        onSelectArmy: (idx) => {
-          this.selectedArmy1000 = idx;
-          this.refresh();
-        },
+        onSelectArmy: (idx) => this.selectArmy1000(idx),
         onBack: () => {
           this.activePanel = 'menu';
           this.refresh();
@@ -148,6 +154,23 @@ export class BattleSelectionScene extends Phaser.Scene {
           this.confirmMatch('tournament', armyIdx, opp, {
             tournamentStage: stage,
             returnPanel: 'tournament',
+          }),
+      });
+    } else if (this.activePanel === 'tower') {
+      renderTowerPanel(this, this.contentContainer, this.campaign, this.selectedArmy1000, this.towerPage, {
+        onSelectArmy: (idx) => this.selectArmy1000(idx),
+        onPageChange: (nextPage) => {
+          this.towerPage = Math.max(0, nextPage);
+          this.refresh();
+        },
+        onBack: () => {
+          this.activePanel = 'menu';
+          this.refresh();
+        },
+        onFightFloor: (floor, armyIdx, opp) =>
+          this.confirmMatch('tower', armyIdx, opp, {
+            towerFloor: floor,
+            returnPanel: 'tower',
           }),
       });
     } else {

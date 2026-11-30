@@ -4,10 +4,6 @@ import { closeBitmapSource, rasterizeSvgToBitmap } from './SvgRasterizer';
 import { itemIconKey, itemIconUrl } from './SwfAssetCatalog';
 import { RIG_SVG_LOAD_SCALE } from './ViewportManager';
 
-const MAX_ICON_TEXTURES = 160;
-const KEEP_ICON_TEXTURES = 96;
-const ICON_IDLE_MS = 10_000;
-
 interface SceneLoaderState {
   pendingCallbacks: Map<string, Array<() => void>>;
   failedKeys: Set<string>;
@@ -21,11 +17,9 @@ export function isSceneLive(scene: Phaser.Scene | undefined): boolean {
 }
 
 const sceneStates = new WeakMap<Phaser.Scene, SceneLoaderState>();
-const hookedIconScenes = new WeakSet<Phaser.Scene>();
 const inFlightSvgTextures = new Map<string, Promise<void>>();
 const svgCallbacks = new Map<string, Array<{ scene: Phaser.Scene; cb: () => void }>>();
 const failedSvgKeys = new Set<string>();
-const iconTextureLru = new Map<string, number>();
 
 function getSceneState(scene: Phaser.Scene): SceneLoaderState {
   let st = sceneStates.get(scene);
@@ -53,42 +47,10 @@ export function collectInUseTextureKeys(scene: Phaser.Scene): Set<string> {
   return used;
 }
 
-function trimIconCache(scene: Phaser.Scene, targetCount: number, minAgeMs: number, skipKey?: string): void {
-  if (iconTextureLru.size <= targetCount) return;
-  const now = Date.now();
-  const inUse = collectInUseTextureKeys(scene);
-  for (const [oldKey, lastUsed] of Array.from(iconTextureLru.entries())) {
-    if (iconTextureLru.size <= targetCount) break;
-    if (oldKey === skipKey || inUse.has(oldKey)) continue;
-    if (now - lastUsed < minAgeMs && iconTextureLru.size <= MAX_ICON_TEXTURES) continue;
-    releaseTexture(scene, oldKey, inUse);
-  }
-}
-
-function touchIconTexture(scene: Phaser.Scene, key: string): void {
-  if (!key.startsWith('icon_')) return;
-  if (!hookedIconScenes.has(scene)) {
-    hookedIconScenes.add(scene);
-    scene.events.once('shutdown', () => {
-      hookedIconScenes.delete(scene);
-      queueMicrotask(() => trimIconCache(scene, KEEP_ICON_TEXTURES, 300));
-    });
-  }
-  iconTextureLru.delete(key);
-  iconTextureLru.set(key, Date.now());
-  if (iconTextureLru.size > MAX_ICON_TEXTURES) {
-    trimIconCache(scene, KEEP_ICON_TEXTURES, ICON_IDLE_MS, key);
-  }
-}
-
 export function releaseTexture(scene: Phaser.Scene, key: string, inUseKeys?: Set<string>): boolean {
-  if (!scene?.textures?.exists(key)) {
-    iconTextureLru.delete(key);
-    return false;
-  }
+  if (!scene?.textures?.exists(key)) return false;
   const used = inUseKeys ?? collectInUseTextureKeys(scene);
   if (used.has(key)) return false;
-  iconTextureLru.delete(key);
   const src = scene.textures.get(key).getSourceImage();
   scene.textures.remove(key);
   closeBitmapSource(src);
@@ -149,10 +111,7 @@ function attachLoaderHandlers(scene: Phaser.Scene, st: SceneLoaderState): void {
 export function ensureSvgTexture(
   scene: Phaser.Scene, key: string, url: string, onLoaded?: () => void, scale: number = RIG_SVG_LOAD_SCALE,
 ): boolean {
-  if (scene.textures.exists(key)) {
-    touchIconTexture(scene, key);
-    return true;
-  }
+  if (scene.textures.exists(key)) return true;
   if (failedSvgKeys.has(key)) return false;
 
   if (onLoaded) {
@@ -166,7 +125,6 @@ export function ensureSvgTexture(
       .then((bmp) => {
         if (!scene.textures.exists(key)) scene.textures.addImage(key, bmp as unknown as HTMLImageElement);
         else closeBitmapSource(bmp);
-        touchIconTexture(scene, key);
         const list = svgCallbacks.get(key);
         svgCallbacks.delete(key);
         if (list) {
@@ -223,16 +181,31 @@ export function ensureItemIconLoaded(
 }
 
 export function ensureSvgBatchLoaded(
-  scene: Phaser.Scene, entries: Array<{ key: string; url: string }>, onAllReady?: () => void,
+  scene: Phaser.Scene,
+  entries: Array<{ key: string; url: string }>,
+  onAllReady?: () => void,
+  onProgress?: (loaded: number, total: number) => void,
 ): boolean {
-  const missing = entries.filter((e) => !scene.textures.exists(e.key));
-  if (missing.length === 0) return true;
-  let remaining = missing.length;
+  const total = entries.length;
+  const missing = entries.filter((e) => !scene.textures.exists(e.key) && !failedSvgKeys.has(e.key));
+  if (missing.length === 0) {
+    onProgress?.(total, total);
+    return true;
+  }
+
+  let loaded = total - missing.length;
+  onProgress?.(loaded, total);
+
   for (const entry of missing) {
-    ensureSvgTexture(scene, entry.key, entry.url, () => {
-      remaining -= 1;
-      if (remaining <= 0) onAllReady?.();
-    });
+    ensureSvgTexture(scene, entry.key, entry.url);
+    const task = inFlightSvgTextures.get(entry.key);
+    const finishOne = () => {
+      loaded += 1;
+      onProgress?.(loaded, total);
+      if (loaded >= total) onAllReady?.();
+    };
+    if (task) void task.then(finishOne);
+    else finishOne();
   }
   return false;
 }
